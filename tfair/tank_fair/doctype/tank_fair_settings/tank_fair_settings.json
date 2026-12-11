@@ -40,7 +40,7 @@
    "fieldtype": "Data",
    "options": "URL",
    "label": "LinkedIn Link",
-   "default": "https://www.linkedin.com/company/tankgroup.com",
+   "default": "https://www.linkedin.com/company/tankgroup/posts/",
    "description": "The \"Follow Tank on LinkedIn\" button candidates see after they submit."
   },
   {

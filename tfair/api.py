@@ -65,7 +65,7 @@ def is_hr(user=None):
 
 
 DEFAULT_LINKS = {
-	"linkedin": "https://www.linkedin.com/company/tankgroup.com",
+	"linkedin": "https://www.linkedin.com/company/tankgroup/posts/",
 	"website": "https://www.tankwaters.com",
 }
 

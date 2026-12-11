@@ -1,6 +1,6 @@
 const BOOT = window.TFAIR_BOOT || {};
 const DATA = BOOT.jobs;
-const LINKS = Object.assign({linkedin:"https://www.linkedin.com/company/tankgroup.com", website:"https://www.tankwaters.com"}, BOOT.links || {});
+const LINKS = Object.assign({linkedin:"https://www.linkedin.com/company/tankgroup/posts/", website:"https://www.tankwaters.com"}, BOOT.links || {});
 const ROUTES = {
   roles:  {key:'roles',  name:'2026 Open Roles',        short:'2026 role',        icon:'💼', bg:'#e8f3fb', items:DATA.vacancies,
            blurb:'Current vacancies we are hiring for now.'},
