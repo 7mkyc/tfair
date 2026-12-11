@@ -64,8 +64,36 @@ def is_hr(user=None):
 	return user != "Guest" and bool(set(frappe.get_roles(user)) & HR_ROLES)
 
 
+DEFAULT_LINKS = {
+	"linkedin": "https://www.linkedin.com/company/tankgroup.com",
+	"website": "https://www.tankwaters.com",
+}
+
+
+def _safe_url(value, default):
+	value = (value or "").strip()
+	if not value:
+		return default
+	if not value.lower().startswith(("http://", "https://")):
+		value = "https://" + value
+	return value
+
+
+def get_links():
+	"""Links HR can change in Tank Fair Settings without a deploy."""
+	try:
+		s = frappe.db.get_singles_dict("Tank Fair Settings")
+	except Exception:
+		s = {}
+	return {
+		"linkedin": _safe_url(s.get("linkedin_url"), DEFAULT_LINKS["linkedin"]),
+		"website": _safe_url(s.get("website_url"), DEFAULT_LINKS["website"]),
+	}
+
+
 def get_boot():
 	return {
+		"links": get_links(),
 		"jobs": get_jobs(),
 		"csrf_token": frappe.sessions.get_csrf_token() if frappe.session.user != "Guest" else "",
 		"is_hr": is_hr(),

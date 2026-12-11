@@ -7,6 +7,10 @@
  "field_order": [
   "dashboard_password",
   "dashboard_help",
+  "section_links",
+  "linkedin_url",
+  "column_break_links",
+  "website_url",
   "section_telegram",
   "telegram_enabled",
   "telegram_bot_token",
@@ -25,6 +29,31 @@
    "fieldtype": "HTML",
    "label": "Dashboard Link",
    "options": "<p>Live dashboard: <a href=\"/rfare/dashboard\" target=\"_blank\">/rfare/dashboard</a></p>"
+  },
+  {
+   "fieldname": "section_links",
+   "fieldtype": "Section Break",
+   "label": "Portal Links"
+  },
+  {
+   "fieldname": "linkedin_url",
+   "fieldtype": "Data",
+   "options": "URL",
+   "label": "LinkedIn Link",
+   "default": "https://www.linkedin.com/company/tankgroup.com",
+   "description": "The \"Follow Tank on LinkedIn\" button candidates see after they submit."
+  },
+  {
+   "fieldname": "column_break_links",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "website_url",
+   "fieldtype": "Data",
+   "options": "URL",
+   "label": "Website Link",
+   "default": "https://www.tankwaters.com",
+   "description": "The website link at the bottom of the portal home page."
   },
   {
    "fieldname": "section_telegram",
@@ -62,7 +91,7 @@
  "index_web_pages_for_search": 0,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-12 12:00:00.000000",
+ "modified": "2026-12-12 15:00:00.000000",
  "modified_by": "Administrator",
  "module": "Tank Fair",
  "name": "Tank Fair Settings",

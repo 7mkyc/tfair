@@ -1,5 +1,6 @@
 const BOOT = window.TFAIR_BOOT || {};
 const DATA = BOOT.jobs;
+const LINKS = Object.assign({linkedin:"https://www.linkedin.com/company/tankgroup.com", website:"https://www.tankwaters.com"}, BOOT.links || {});
 const ROUTES = {
   roles:  {key:'roles',  name:'2026 Open Roles',        short:'2026 role',        icon:'💼', bg:'#e8f3fb', items:DATA.vacancies,
            blurb:'Current vacancies we are hiring for now.'},
@@ -69,7 +70,7 @@ function home(){
       </div>
     </section>
   </div>
-  <footer>${esc(DATA.about)}<br><br>Tank for Industry &amp; Trade · <a href="https://www.tankwaters.com" target="_blank" rel="noopener">tankwaters.com</a></footer>`;
+  <footer>${esc(DATA.about)}<br><br>Tank for Industry &amp; Trade · <a href="${esc(LINKS.website)}" target="_blank" rel="noopener">${esc(LINKS.website.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a></footer>`;
 }
 
 function card(route,it){
@@ -341,7 +342,7 @@ function done(){
     <p style="color:var(--muted);font-size:14px;max-width:440px;margin:0 auto 16px">Our Talent Acquisition team will contact shortlisted candidates. Drop by the booth — we’d love to meet you.</p>
     <div class="links">
       <button class="btn" onclick="go('#/')">Explore more roles</button>
-      <a class="btn ghost" style="text-decoration:none" href="https://www.linkedin.com/company/tankgroup.com" target="_blank" rel="noopener">Follow Tank on LinkedIn</a>
+      <a class="btn ghost" style="text-decoration:none" href="${esc(LINKS.linkedin)}" target="_blank" rel="noopener">Follow Tank on LinkedIn</a>
     </div>
   </div>`;
 }
