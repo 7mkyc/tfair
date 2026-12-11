@@ -1,0 +1,1460 @@
+{
+ "vacancies": [
+  {
+   "id": "TK-001",
+   "title": "Process Excellence Supervisor",
+   "dept": "Business Process Excellence",
+   "section": "Business Process Excellence",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Supervise process standardization and improvement initiatives to improve efficiency, control and cross-functional execution.",
+   "duties": [
+    "Map and document priority workflows, SOPs and responsibilities.",
+    "Coordinate improvement actions with process owners and track closure.",
+    "Measure process performance and identify automation opportunities."
+   ],
+   "kpis": [
+    "SOPs/process maps approved and updated on schedule.",
+    "Improvement actions closed by target date (%).",
+    "Measured reduction in process cycle time or rework."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Engineering, Business or related field.",
+    "3–5 years in process improvement, operational excellence or quality; strong Excel and process mapping skills."
+   ]
+  },
+  {
+   "id": "TK-002",
+   "title": "Sales Senior Specialist - Delta",
+   "dept": "Commercial",
+   "section": "General Trade",
+   "period": "Q4 2026",
+   "location": "Delta",
+   "purpose": "Drive profitable sales growth and customer coverage across Delta within the General Trade channel.",
+   "duties": [
+    "Manage assigned Delta accounts and achieve sales/collection objectives.",
+    "Execute promotions, product availability and merchandising standards.",
+    "Monitor distributor/customer performance and report market feedback."
+   ],
+   "kpis": [
+    "Sales achievement vs monthly target (%).",
+    "Active customer coverage and productive visits.",
+    "Collection performance and overdue balances."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Business, Commerce or related field.",
+    "Relevant field sales experience in FMCG, home appliances or consumer durables; strong negotiation and reporting skills."
+   ]
+  },
+  {
+   "id": "TK-003",
+   "title": "Sales Specialist - West Delta",
+   "dept": "Commercial",
+   "section": "General Trade",
+   "period": "Q4 2026",
+   "location": "West Delta",
+   "purpose": "Drive profitable sales growth and customer coverage across West Delta within the General Trade channel.",
+   "duties": [
+    "Manage assigned West Delta accounts and achieve sales/collection objectives.",
+    "Execute promotions, product availability and merchandising standards.",
+    "Monitor distributor/customer performance and report market feedback."
+   ],
+   "kpis": [
+    "Sales achievement vs monthly target (%).",
+    "Active customer coverage and productive visits.",
+    "Collection performance and overdue balances."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Business, Commerce or related field.",
+    "Relevant field sales experience in FMCG, home appliances or consumer durables; strong negotiation and reporting skills."
+   ]
+  },
+  {
+   "id": "TK-004",
+   "title": "Sales Senior Specialist - Cairo",
+   "dept": "Commercial",
+   "section": "General Trade",
+   "period": "Q4 2026",
+   "location": "Cairo",
+   "purpose": "Drive profitable sales growth and customer coverage across Cairo within the General Trade channel.",
+   "duties": [
+    "Manage assigned Cairo accounts and achieve sales/collection objectives.",
+    "Execute promotions, product availability and merchandising standards.",
+    "Monitor distributor/customer performance and report market feedback."
+   ],
+   "kpis": [
+    "Sales achievement vs monthly target (%).",
+    "Active customer coverage and productive visits.",
+    "Collection performance and overdue balances."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Business, Commerce or related field.",
+    "Relevant field sales experience in FMCG, home appliances or consumer durables; strong negotiation and reporting skills."
+   ]
+  },
+  {
+   "id": "TK-005",
+   "title": "Sales Senior Specialist - Modern Trade Cairo",
+   "dept": "Commercial",
+   "section": "Modern Trade",
+   "period": "Q4 2026",
+   "location": "Cairo",
+   "purpose": "Drive profitable sales growth and customer coverage across Cairo within the Modern Trade channel.",
+   "duties": [
+    "Manage assigned Cairo accounts and achieve sales/collection objectives.",
+    "Execute promotions, product availability and merchandising standards.",
+    "Monitor distributor/customer performance and report market feedback."
+   ],
+   "kpis": [
+    "Sales achievement vs monthly target (%).",
+    "Active customer coverage and productive visits.",
+    "Collection performance and overdue balances."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Business, Commerce or related field.",
+    "Relevant field sales experience in FMCG, home appliances or consumer durables; strong negotiation and reporting skills."
+   ]
+  },
+  {
+   "id": "TK-006",
+   "title": "Sales Senior Specialist - General Trade Cairo",
+   "dept": "Commercial",
+   "section": "General Trade",
+   "period": "Q4 2026",
+   "location": "Cairo",
+   "purpose": "Drive profitable sales growth and customer coverage across Cairo within the General Trade channel.",
+   "duties": [
+    "Manage assigned Cairo accounts and achieve sales/collection objectives.",
+    "Execute promotions, product availability and merchandising standards.",
+    "Monitor distributor/customer performance and report market feedback."
+   ],
+   "kpis": [
+    "Sales achievement vs monthly target (%).",
+    "Active customer coverage and productive visits.",
+    "Collection performance and overdue balances."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Business, Commerce or related field.",
+    "Relevant field sales experience in FMCG, home appliances or consumer durables; strong negotiation and reporting skills."
+   ]
+  },
+  {
+   "id": "TK-007",
+   "title": "Sales Senior Specialist - General Trade Cairo",
+   "dept": "Commercial",
+   "section": "General Trade",
+   "period": "Q4 2026",
+   "location": "Cairo",
+   "purpose": "Drive profitable sales growth and customer coverage across Cairo within the General Trade channel.",
+   "duties": [
+    "Manage assigned Cairo accounts and achieve sales/collection objectives.",
+    "Execute promotions, product availability and merchandising standards.",
+    "Monitor distributor/customer performance and report market feedback."
+   ],
+   "kpis": [
+    "Sales achievement vs monthly target (%).",
+    "Active customer coverage and productive visits.",
+    "Collection performance and overdue balances."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Business, Commerce or related field.",
+    "Relevant field sales experience in FMCG, home appliances or consumer durables; strong negotiation and reporting skills."
+   ]
+  },
+  {
+   "id": "TK-013",
+   "title": "Treasury Senior Specialist",
+   "dept": "Finance",
+   "section": "Finance",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Execute daily cash and banking activities, ensuring accurate liquidity visibility and timely settlement of obligations.",
+   "duties": [
+    "Prepare cash position and short-term cash-flow reports.",
+    "Process bank transactions, transfers and facility documentation.",
+    "Reconcile treasury records and monitor maturities, interest and charges."
+   ],
+   "kpis": [
+    "Daily cash reports issued on time.",
+    "Treasury transaction accuracy and reconciliation closure.",
+    "Bank charges and overdue facility actions tracked."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Accounting, Finance or Commerce.",
+    "4+ years in treasury operations, preferably in manufacturing; banking and Excel proficiency."
+   ]
+  },
+  {
+   "id": "TK-014",
+   "title": "Budget Controller",
+   "dept": "Finance",
+   "section": "Finance",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Support budget discipline and management decisions through cost control, variance analysis and reliable reporting.",
+   "duties": [
+    "Prepare and consolidate budget forecasts and actual-vs-budget analysis.",
+    "Review cost drivers and investigate material variances with departments.",
+    "Support monthly reporting, budgeting controls and corrective action tracking."
+   ],
+   "kpis": [
+    "Budget reports issued by agreed deadlines.",
+    "Variance explanations completed for material deviations.",
+    "Forecast accuracy and corrective actions closed."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Accounting or Finance.",
+    "5–8 years in budgeting/cost control with manufacturing costing exposure; advanced Excel."
+   ]
+  },
+  {
+   "id": "TK-015",
+   "title": "Finance Service Center Assistant Manager",
+   "dept": "Finance",
+   "section": "Finance",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Lead financial operations supporting service-center transactions, controls and period-end reporting.",
+   "duties": [
+    "Oversee service revenue, spare-parts, warranty and returns accounting.",
+    "Review reconciliations, credit notes and closing entries.",
+    "Coordinate control improvements and audit requests with service operations."
+   ],
+   "kpis": [
+    "Month-end closing completed on time.",
+    "Reconciliation exceptions and aged open items reduced.",
+    "Accounting adjustments and control findings resolved."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Accounting or Finance.",
+    "6+ years in accounting, including supervisory experience; after-sales, inventory or service-center exposure preferred."
+   ]
+  },
+  {
+   "id": "TK-016",
+   "title": "Treasury Manager",
+   "dept": "Finance",
+   "section": "Finance",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Own liquidity planning, banking facilities and treasury controls to ensure funding continuity and prudent cash management.",
+   "duties": [
+    "Lead cash-flow forecasting, working-capital and funding plans.",
+    "Manage bank relationships, credit facilities, FX and trade-finance activities.",
+    "Supervise treasury operations, compliance and team performance."
+   ],
+   "kpis": [
+    "Forecast liquidity accuracy and funding availability.",
+    "Banking facility utilization and financing cost.",
+    "Timely treasury settlements and control compliance."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Finance, Accounting or related discipline.",
+    "8+ years in treasury with manufacturing exposure, ideally home appliances/electronics; managerial ownership of banks and facilities."
+   ]
+  },
+  {
+   "id": "TK-017",
+   "title": "Tax Assistant Specialist",
+   "dept": "Finance",
+   "section": "Finance",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Support accurate, timely tax documentation, reconciliation and statutory submissions.",
+   "duties": [
+    "Prepare tax working papers, schedules and supporting documentation.",
+    "Assist with VAT, withholding and other tax reconciliations/returns.",
+    "Maintain records and respond to internal tax queries."
+   ],
+   "kpis": [
+    "Tax schedules prepared within deadlines.",
+    "Reconciliation discrepancies resolved.",
+    "Completeness and accuracy of tax documentation."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Accounting or Commerce.",
+    "1–3 years in Egyptian taxation; good Excel and attention to detail."
+   ]
+  },
+  {
+   "id": "TK-018",
+   "title": "Tax Senior Specialist",
+   "dept": "Finance",
+   "section": "Finance",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Manage routine tax compliance and support tax planning, audits and regulatory correspondence.",
+   "duties": [
+    "Review VAT, withholding and other relevant tax declarations.",
+    "Coordinate tax inspections and reconcile tax ledgers.",
+    "Advise finance stakeholders on applicable tax documentation and controls."
+   ],
+   "kpis": [
+    "Statutory filings on time (%).",
+    "Tax reconciliation accuracy and unresolved items.",
+    "Audit/inspection requirements completed by deadline."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Accounting, Finance or Commerce.",
+    "4–6 years of Egyptian corporate tax experience, preferably in manufacturing; strong tax-law and Excel knowledge."
+   ]
+  },
+  {
+   "id": "TK-021",
+   "title": "Merchandiser - Delta",
+   "dept": "Marketing",
+   "section": "Trade Marketing",
+   "period": "Q4 2026",
+   "location": "Delta",
+   "purpose": "Ensure strong in-store product visibility, display execution and stock availability across assigned outlets in Delta.",
+   "duties": [
+    "Visit assigned stores and implement planograms/promotional displays.",
+    "Check price tags, stock availability and competitor activity.",
+    "Report field observations, display gaps and corrective actions."
+   ],
+   "kpis": [
+    "Store visit coverage vs plan.",
+    "Planogram/promotion compliance (%).",
+    "Out-of-stock and display issues closed."
+   ],
+   "reqs": [
+    "Relevant diploma or bachelor’s degree.",
+    "Prior field merchandising/retail execution experience preferred, ideally consumer electronics or home appliances; mobile reporting skills."
+   ]
+  },
+  {
+   "id": "TK-022",
+   "title": "Merchandiser - Upper Egypt",
+   "dept": "Marketing",
+   "section": "Trade Marketing",
+   "period": "Q4 2026",
+   "location": "Upper Egypt",
+   "purpose": "Ensure strong in-store product visibility, display execution and stock availability across assigned outlets in Upper Egypt.",
+   "duties": [
+    "Visit assigned stores and implement planograms/promotional displays.",
+    "Check price tags, stock availability and competitor activity.",
+    "Report field observations, display gaps and corrective actions."
+   ],
+   "kpis": [
+    "Store visit coverage vs plan.",
+    "Planogram/promotion compliance (%).",
+    "Out-of-stock and display issues closed."
+   ],
+   "reqs": [
+    "Relevant diploma or bachelor’s degree.",
+    "Prior field merchandising/retail execution experience preferred, ideally consumer electronics or home appliances; mobile reporting skills."
+   ]
+  },
+  {
+   "id": "TK-025",
+   "title": "Quality Control Specialist",
+   "dept": "Service Center",
+   "section": "Service Center",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Verify the quality of repaired and serviced products before customer handover to reduce repeat failures and complaints.",
+   "duties": [
+    "Inspect completed repairs against approved quality checklists.",
+    "Record defects and coordinate rework with technicians.",
+    "Analyze recurring failures and recommend service-quality improvements."
+   ],
+   "kpis": [
+    "First-time quality pass rate.",
+    "Repeat repair/return rate.",
+    "Inspection turnaround time and closure of defects."
+   ],
+   "reqs": [
+    "Technical diploma or degree in Engineering or related field.",
+    "2+ years in appliance/electronics quality inspection or after-sales technical service; testing and reporting capability."
+   ]
+  },
+  {
+   "id": "TK-027",
+   "title": "Logistics Supervisor",
+   "dept": "Supply Chain",
+   "section": "Logistics",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Supervise inbound/outbound logistics activities to ensure safe, timely and cost-effective product movement.",
+   "duties": [
+    "Plan dispatches and coordinate transporters, warehouses and receiving teams.",
+    "Monitor delivery documents, inventory handovers and service issues.",
+    "Control logistics performance, incidents and daily team activity."
+   ],
+   "kpis": [
+    "On-time delivery rate.",
+    "Transport cost per shipment or unit.",
+    "Delivery discrepancies, damages and claims closure."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Logistics, Business or relevant field.",
+    "4+ years in logistics/transport operations with supervisory exposure; manufacturing/distribution preferred."
+   ]
+  },
+  {
+   "id": "TK-130",
+   "title": "Customer Operation Specialist - Dispenser",
+   "dept": "Service Center",
+   "section": "Service Center",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Handle dispenser-service customer requests and coordinate operational resolution through to closure.",
+   "duties": [
+    "Receive and document customer requests and service cases in CRM.",
+    "Coordinate technicians, appointments and follow-up with relevant teams.",
+    "Update customers and escalate overdue or unresolved cases."
+   ],
+   "kpis": [
+    "Case resolution within SLA (%).",
+    "Customer response and follow-up time.",
+    "Reopened cases and customer satisfaction."
+   ],
+   "reqs": [
+    "Bachelor’s degree or relevant equivalent.",
+    "2–5 years in customer-facing service operations, ideally dispensers, home appliances or related products; CRM and communication skills."
+   ]
+  },
+  {
+   "id": "TK-131",
+   "title": "Customer Operation Specialist - Dispenser",
+   "dept": "Service Center",
+   "section": "Service Center",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Handle dispenser-service customer requests and coordinate operational resolution through to closure.",
+   "duties": [
+    "Receive and document customer requests and service cases in CRM.",
+    "Coordinate technicians, appointments and follow-up with relevant teams.",
+    "Update customers and escalate overdue or unresolved cases."
+   ],
+   "kpis": [
+    "Case resolution within SLA (%).",
+    "Customer response and follow-up time.",
+    "Reopened cases and customer satisfaction."
+   ],
+   "reqs": [
+    "Bachelor’s degree or relevant equivalent.",
+    "2–5 years in customer-facing service operations, ideally dispensers, home appliances or related products; CRM and communication skills."
+   ]
+  },
+  {
+   "id": "TK-209",
+   "title": "E-commerce Assistant Manager",
+   "dept": "Digital Marketing",
+   "section": "E-Commerce",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Manage day-to-day online sales operations and performance across digital commerce channels.",
+   "duties": [
+    "Coordinate product listings, pricing, promotions and campaign execution.",
+    "Track online orders, fulfillment exceptions and customer experience.",
+    "Analyze conversion, revenue and platform performance to improve results."
+   ],
+   "kpis": [
+    "E-commerce sales vs target.",
+    "Conversion rate and order fulfillment SLA.",
+    "Listing accuracy and cancellation/return rate."
+   ],
+   "reqs": [
+    "Bachelor’s degree in Business, Marketing or related field.",
+    "5+ years in e-commerce/digital sales with team or project leadership; analytics and marketplace experience."
+   ]
+  },
+  {
+   "id": "TK-210",
+   "title": "Senior Talent Acquisition Specialist",
+   "dept": "HR",
+   "section": "HR",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Deliver end-to-end recruitment for assigned functions while strengthening candidate experience and hiring quality.",
+   "duties": [
+    "Manage sourcing, screening, interviewing and shortlists for approved requests.",
+    "Coordinate hiring managers, interviews, offers and candidate communication.",
+    "Maintain accurate recruitment tracker, talent pools and sourcing analytics."
+   ],
+   "kpis": [
+    "Time-to-shortlist and time-to-fill.",
+    "Offer acceptance and candidate joining rates.",
+    "Qualified shortlist ratio and hiring-manager satisfaction."
+   ],
+   "reqs": [
+    "Bachelor’s degree in HR, Business or related field.",
+    "4–6 years in full-cycle recruitment; manufacturing or trading recruitment experience preferred; strong stakeholder communication."
+   ]
+  },
+  {
+   "id": "TK-211",
+   "title": "Draftsman",
+   "dept": "R&D",
+   "section": "R&D",
+   "period": "Q4 2026",
+   "location": "Cairo HQ",
+   "purpose": "Produce accurate technical drawings and documentation that support product design, prototyping and manufacturing.",
+   "duties": [
+    "Prepare and revise 2D/3D engineering drawings and bills of materials.",
+    "Convert design inputs into production-ready technical documents.",
+    "Maintain drawing revisions and coordinate clarifications with engineers."
+   ],
+   "kpis": [
+    "Drawing accuracy and first-pass approval rate.",
+    "On-time drawing completion.",
+    "Revision errors and rework requests."
+   ],
+   "reqs": [
+    "Technical diploma or bachelor’s degree in Mechanical Engineering or relevant discipline.",
+    "2+ years using AutoCAD and preferably SolidWorks; understanding of manufacturing drawings, dimensions and tolerances."
+   ]
+  }
+ ],
+ "pool": [
+  {
+   "id": "TP27-01",
+   "title": "Business Process Excellence",
+   "dept": "Business Process Excellence",
+   "purpose": "Support mapping and improvement of business processes and promote consistent, efficient ways of working.",
+   "duties": [
+    "Document workflows, procedures and improvement opportunities.",
+    "Help maintain process KPIs and follow up agreed actions.",
+    "Support cross-functional workshops and automation opportunities."
+   ],
+   "kpis": [
+    "Process maps and SOPs completed/updated.",
+    "Improvement actions closed on time.",
+    "Reduction in rework or cycle time."
+   ],
+   "reqs": [
+    "Business, Industrial Engineering or related degree. Strong Excel and process-mapping skills.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-02",
+   "title": "Commercial",
+   "dept": "Commercial",
+   "purpose": "Support sales execution, customer relationships and route-to-market performance across Tank channels.",
+   "duties": [
+    "Maintain customer and territory information and follow up sales activity.",
+    "Assist with sales performance, market coverage and distributor coordination.",
+    "Identify sales opportunities and escalate customer issues."
+   ],
+   "kpis": [
+    "Sales target achievement or supported conversion.",
+    "Customer coverage and visit-plan completion.",
+    "Sales reporting accuracy and timeliness."
+   ],
+   "reqs": [
+    "Business, Commerce or related degree. Communication, Excel and customer-facing skills.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-03",
+   "title": "Digital Marketing",
+   "dept": "Digital Marketing",
+   "purpose": "Support digital customer acquisition, campaign execution and online brand performance.",
+   "duties": [
+    "Prepare and coordinate digital content and campaign calendars.",
+    "Track website, social and advertising performance.",
+    "Work with commercial and creative teams on campaign improvements."
+   ],
+   "kpis": [
+    "Campaign reach and engagement.",
+    "Qualified leads and conversion rate.",
+    "Campaign delivery against schedule."
+   ],
+   "reqs": [
+    "Marketing, Business, Communications or related degree. Digital platform literacy and analytical skills.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-04",
+   "title": "Finance",
+   "dept": "Finance",
+   "purpose": "Support reliable financial records, reporting and controls for decision-making.",
+   "duties": [
+    "Assist with reconciliations and financial data validation.",
+    "Prepare routine reports, variance analyses and supporting schedules.",
+    "Follow finance policies, documentation and month-end timelines."
+   ],
+   "kpis": [
+    "Reporting accuracy and on-time delivery.",
+    "Reconciliation completion and exception closure.",
+    "Compliance with financial controls."
+   ],
+   "reqs": [
+    "Accounting, Finance or Commerce degree. Excel and accounting fundamentals.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-05",
+   "title": "HR",
+   "dept": "HR",
+   "purpose": "Support talent, employee services and people-development processes through accurate, confidential execution.",
+   "duties": [
+    "Maintain HR records and coordinate employee or candidate processes.",
+    "Support reporting, recruitment and learning activities.",
+    "Help communicate policies and follow up employee requests."
+   ],
+   "kpis": [
+    "HR data accuracy and completion.",
+    "Service/request turnaround time.",
+    "Recruitment or learning activity completion."
+   ],
+   "reqs": [
+    "HR, Business, Psychology or related degree. Excel, discretion and communication skills.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-06",
+   "title": "HSE",
+   "dept": "HSE",
+   "purpose": "Support a safe and compliant workplace through hazard identification and HSE awareness.",
+   "duties": [
+    "Participate in inspections and identify unsafe conditions.",
+    "Track corrective actions and HSE documentation.",
+    "Support awareness sessions and incident-reporting processes."
+   ],
+   "kpis": [
+    "HSE inspection completion.",
+    "Corrective actions closed by due date.",
+    "Near-miss reporting and training coverage."
+   ],
+   "reqs": [
+    "Engineering, Science, Occupational Safety or related degree. Safety awareness and documentation skills.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-07",
+   "title": "Industrial Engineering",
+   "dept": "Industrial Engineering",
+   "purpose": "Improve production efficiency through measurement, line balancing and continuous improvement.",
+   "duties": [
+    "Collect time, capacity and productivity data.",
+    "Support line balancing and process improvement studies.",
+    "Prepare layout, labor and efficiency analyses."
+   ],
+   "kpis": [
+    "Productivity and labor efficiency.",
+    "Cycle-time and bottleneck improvement.",
+    "Accuracy of standard-time studies."
+   ],
+   "reqs": [
+    "Industrial, Production or Mechanical Engineering degree. Data analysis and shop-floor aptitude.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-08",
+   "title": "Internal Audit",
+   "dept": "Internal Audit",
+   "purpose": "Support risk-based reviews, control testing and follow-up of corrective measures.",
+   "duties": [
+    "Prepare audit working papers and conduct documented tests.",
+    "Identify control gaps and summarize observations.",
+    "Track management action plans and closure evidence."
+   ],
+   "kpis": [
+    "Audit work completed to plan.",
+    "Working-paper quality and accuracy.",
+    "Audit findings closed by due date."
+   ],
+   "reqs": [
+    "Accounting, Finance, Business or related degree. Analytical skills, integrity and Excel.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-09",
+   "title": "IT",
+   "dept": "IT",
+   "purpose": "Support stable business technology services, user assistance and secure system operation.",
+   "duties": [
+    "Log and resolve user incidents or escalate appropriately.",
+    "Support application testing, system documentation and access controls.",
+    "Help monitor service performance and recurring issues."
+   ],
+   "kpis": [
+    "Tickets resolved within SLA.",
+    "First-time resolution and user satisfaction.",
+    "Documentation and access-control compliance."
+   ],
+   "reqs": [
+    "Computer Science, IT or related qualification. Troubleshooting and user-support fundamentals.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-10",
+   "title": "Legal",
+   "dept": "Legal",
+   "purpose": "Support contractual documentation, legal research and compliance follow-up.",
+   "duties": [
+    "Organize contracts and legal records.",
+    "Assist with legal research, correspondence and drafting.",
+    "Track deadlines and coordinate with internal stakeholders."
+   ],
+   "kpis": [
+    "Contract/review turnaround time.",
+    "Document completeness and accuracy.",
+    "Regulatory deadline compliance."
+   ],
+   "reqs": [
+    "Bachelor of Laws. Strong Arabic drafting, English reading and attention to detail.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-11",
+   "title": "Marketing",
+   "dept": "Marketing",
+   "purpose": "Support brand visibility, market intelligence and coordinated campaign execution.",
+   "duties": [
+    "Assist with briefs, creative approvals and marketing materials.",
+    "Collect competitor and market observations.",
+    "Track campaign activities and marketing performance."
+   ],
+   "kpis": [
+    "Campaign delivery against plan.",
+    "Brand-material accuracy and consistency.",
+    "Marketing activity reporting timeliness."
+   ],
+   "reqs": [
+    "Marketing, Business or related degree. Communication and brand awareness.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-12",
+   "title": "Operations",
+   "dept": "Operations",
+   "purpose": "Support daily manufacturing operations, productivity and coordinated issue resolution.",
+   "duties": [
+    "Monitor output, quality and operational deviations.",
+    "Coordinate with production, maintenance and planning teams.",
+    "Support improvements to procedures, reporting and shop-floor performance."
+   ],
+   "kpis": [
+    "Output against plan.",
+    "Scrap/rework or first-pass yield.",
+    "Operational issue closure time."
+   ],
+   "reqs": [
+    "Engineering or relevant technical degree. Analytical thinking and operational discipline.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-13",
+   "title": "R&D",
+   "dept": "R&D",
+   "purpose": "Support product development, validation and documentation for Tank appliances.",
+   "duties": [
+    "Assist with testing, prototypes and material or component evaluations.",
+    "Maintain test results, specifications and engineering records.",
+    "Coordinate corrective actions with quality and production teams."
+   ],
+   "kpis": [
+    "Tests completed on schedule.",
+    "Documentation and test-data accuracy.",
+    "Product issue or design-action closure."
+   ],
+   "reqs": [
+    "Engineering, Science or relevant technical degree. Lab/testing skills and technical reporting.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-14",
+   "title": "Service Center",
+   "dept": "Service Center",
+   "purpose": "Support efficient after-sales service and timely customer issue resolution.",
+   "duties": [
+    "Register and monitor service requests and escalations.",
+    "Coordinate repairs, spares and warranty-related follow-up.",
+    "Maintain accurate service records and customer updates."
+   ],
+   "kpis": [
+    "Service turnaround time.",
+    "Cases resolved within SLA.",
+    "Customer satisfaction and repeat-complaint rate."
+   ],
+   "reqs": [
+    "Business, Engineering or relevant qualification. Customer service and coordination skills.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  },
+  {
+   "id": "TP27-15",
+   "title": "Supply Chain",
+   "dept": "Supply Chain",
+   "purpose": "Support product and material availability through accurate planning, purchasing or logistics coordination.",
+   "duties": [
+    "Monitor orders, inventory, deliveries and supporting documents.",
+    "Coordinate with suppliers, warehouses and internal stakeholders.",
+    "Track exceptions and prepare supply-chain performance reports."
+   ],
+   "kpis": [
+    "On-time delivery or availability.",
+    "Inventory/reporting accuracy.",
+    "Purchase/order issue resolution time."
+   ],
+   "reqs": [
+    "Supply Chain, Logistics, Commerce, Business or Engineering degree. Excel and coordination skills.",
+    "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
+    "Teamwork, clear communication and proficiency with the tools relevant to your work."
+   ]
+  }
+ ],
+ "poolIntro": "Register your interest in future opportunities with Tank. We may contact you if a suitable opening is confirmed. This posting is an invitation to join our talent pool.",
+ "about": "Founded in Egypt in 2001, Tank develops home solutions across water filtration and purification, cooling products, reusable bottles, and small domestic appliances.",
+ "internships": [
+  {
+   "id": "IP-001",
+   "full": "Process Excellence Internship Program",
+   "title": "Process Excellence",
+   "dept": "Business Process Excellence",
+   "location": "Cairo HQ",
+   "purpose": "Get hands-on exposure to how teams simplify work, improve controls and build processes that are easier to follow and scale.",
+   "duties": [
+    "Help map workflows and update process documents and standard operating procedures.",
+    "Support improvement actions with process owners and keep trackers clear and up to date.",
+    "Review process data, spot recurring gaps and share practical ideas for automation or simplification."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Join the Process Excellence team for a hands-on introduction to workflow mapping, process documentation and improvement tracking. You’ll support real projects, learn how teams solve operational gaps and build practical Excel and problem-solving skills."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Work with process owners on longer-term improvement projects, from mapping current workflows to tracking actions and updating procedures. You’ll take on meaningful deliverables, analyze process data and help identify smarter, simpler ways of working."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support the second-half improvement roadmap by reviewing workflows, maintaining project trackers and helping turn process findings into clear actions. You’ll gain deeper exposure to operational excellence, controls and practical automation opportunities."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Engineering, Business Administration, Operations Management or a related field.",
+    "Comfortable with Excel, clear documentation, teamwork and structured problem-solving."
+   ]
+  },
+  {
+   "id": "IP-002",
+   "full": "General Trade Sales Internship Program – Delta",
+   "title": "General Trade Sales – Delta",
+   "dept": "Commercial · General Trade · Delta",
+   "location": "Delta",
+   "purpose": "Build real-world sales exposure by supporting customer coverage, product availability and market execution across the Delta region.",
+   "duties": [
+    "Support account and outlet follow-up using approved sales and collection trackers.",
+    "Join field visits and help check product availability, visibility and promotional execution.",
+    "Organize sales updates, customer feedback and market observations for the commercial team."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get a fast-paced introduction to field sales across the Delta region. You’ll join selected outlet visits, support product-availability and promotion checks, and help organize customer and market updates for the commercial team."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support the Delta sales team through customer follow-up, outlet coverage tracking and sales reporting. You’ll build commercial confidence, learn how field execution drives results and contribute to account and market updates throughout the round."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Work alongside the Delta commercial team during a key sales period, supporting outlet visits, promotional execution and customer-performance tracking. You’ll turn field observations into clear updates and help the team stay on top of priorities."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Business Administration, Commerce, Marketing or a related field.",
+    "Confident communicator with solid Excel skills and an interest in field sales and customer relationships."
+   ]
+  },
+  {
+   "id": "IP-003",
+   "full": "General Trade Sales Internship Program – West Delta",
+   "title": "General Trade Sales – West Delta",
+   "dept": "Commercial · General Trade · West Delta",
+   "location": "West Delta",
+   "purpose": "Build real-world sales exposure by supporting customer coverage, product availability and market execution across West Delta.",
+   "duties": [
+    "Support account and outlet follow-up using approved sales and collection trackers.",
+    "Join field visits and help check product availability, visibility and promotional execution.",
+    "Organize sales updates, customer feedback and market observations for the commercial team."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Explore field sales in West Delta through selected customer visits, availability checks and promotion follow-up. You’ll help capture market feedback, update simple trackers and understand how strong execution connects brands with customers."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support customer coverage and sales tracking across West Delta while learning how commercial plans are executed in the field. You’ll assist with reports, outlet follow-up and market insights over a six-month placement."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the West Delta sales team for hands-on exposure to customer follow-up, product visibility and promotional execution. You’ll help maintain accurate updates and support the team in responding quickly to field opportunities and gaps."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Business Administration, Commerce, Marketing or a related field.",
+    "Confident communicator with solid Excel skills and an interest in field sales and customer relationships."
+   ]
+  },
+  {
+   "id": "IP-004",
+   "full": "General Trade Sales Internship Program – Cairo",
+   "title": "General Trade Sales – Cairo",
+   "dept": "Commercial · General Trade · Cairo",
+   "location": "Cairo",
+   "purpose": "Build real-world sales exposure by supporting customer coverage, product availability and market execution across Cairo.",
+   "duties": [
+    "Support account and outlet follow-up using approved sales and collection trackers.",
+    "Join field visits and help check product availability, visibility and promotional execution.",
+    "Organize sales updates, customer feedback and market observations for the commercial team."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get real exposure to Cairo’s general-trade market by supporting outlet visits, product checks and sales updates. You’ll learn the basics of customer coverage, field execution and professional communication in a busy commercial environment."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Work with the Cairo sales team on customer follow-up, outlet coverage and performance reporting. You’ll develop a practical understanding of sales operations while supporting accurate trackers and clear market feedback."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support Cairo’s field-sales activities during the second half of the year, including outlet follow-up, promotional checks and market reporting. You’ll gain ownership of recurring updates and build strong commercial and communication skills."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Business Administration, Commerce, Marketing or a related field.",
+    "Confident communicator with solid Excel skills and an interest in field sales and customer relationships."
+   ]
+  },
+  {
+   "id": "IP-005",
+   "full": "Modern Trade Sales Internship Program – Cairo",
+   "title": "Modern Trade Sales – Cairo",
+   "dept": "Commercial · Modern Trade · Cairo",
+   "location": "Cairo",
+   "purpose": "Learn how major retail accounts are supported through accurate reporting, promotion follow-up and strong in-store execution.",
+   "duties": [
+    "Help update account sales, stock and promotion trackers for assigned modern-trade customers.",
+    "Support checks on product listings, availability, pricing and merchandising standards.",
+    "Prepare clear account updates and summarize customer or market feedback for the team."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Learn how major retail accounts operate by supporting product-listing, pricing, availability and promotion checks. You’ll help organize account data and get practical exposure to modern-trade sales and in-store execution."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support modern-trade account activities through sales reporting, stock follow-up and promotional tracking. You’ll work with real account data, build commercial awareness and learn how retail partnerships are managed over time."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the modern-trade team to support account performance, seasonal promotions and product availability across Cairo. You’ll maintain clear updates, flag execution gaps and help the team keep customer plans moving."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Business Administration, Commerce, Marketing or a related field.",
+    "Strong attention to detail, communication skills and confidence working with Excel and sales data."
+   ]
+  },
+  {
+   "id": "IP-006",
+   "full": "Treasury Internship Program",
+   "title": "Treasury",
+   "dept": "Finance · Treasury",
+   "location": "Cairo HQ",
+   "purpose": "See how daily cash, banking activities and liquidity reporting come together inside a fast-moving finance team.",
+   "duties": [
+    "Help prepare cash-position updates and organize short-term cash-flow inputs.",
+    "Support bank transaction records, payment documentation and basic reconciliations.",
+    "Maintain trackers for bank charges, facility dates and treasury follow-up actions."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get an introduction to daily cash and banking operations by supporting cash-position updates, payment records and basic reconciliations. You’ll build confidence with financial data, Excel and the controls that keep treasury work accurate."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support the treasury team with cash-flow inputs, bank documentation, transaction records and reconciliation follow-up. Over six months, you’ll gain practical exposure to liquidity planning and take ownership of recurring trackers and updates."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Work with the treasury team on daily banking activities, cash reporting and facility follow-up during the second half of the year. You’ll help keep records complete, deadlines visible and financial information accurate and confidential."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Accounting, Finance, Commerce or a related field.",
+    "Good numerical skills, Excel basics, accuracy and respect for confidential financial information."
+   ]
+  },
+  {
+   "id": "IP-007",
+   "full": "Budgeting and Cost Control Internship Program",
+   "title": "Budgeting and Cost Control",
+   "dept": "Finance · Budgeting and Cost Control",
+   "location": "Cairo HQ",
+   "purpose": "Learn how budgets, forecasts and cost analysis support smarter business decisions and stronger financial control.",
+   "duties": [
+    "Help consolidate budget and forecast inputs from different departments.",
+    "Support actual-versus-budget analysis and investigate key cost movements.",
+    "Prepare clean monthly reporting files and track agreed follow-up actions."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Learn how budgets and cost reports support business decisions. You’ll help organize department inputs, update simple analysis files and explore the story behind actual-versus-budget movements."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support budget preparation, forecast updates and monthly variance analysis across a full planning cycle. You’ll work with financial data, investigate key movements and help prepare clear management-reporting files."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the finance team during the second-half forecast and reporting cycle. You’ll consolidate inputs, support cost analysis and track follow-up actions while building strong Excel and analytical skills."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Accounting, Finance, Economics or a related field.",
+    "Strong Excel foundation, analytical thinking and the ability to explain numbers clearly."
+   ]
+  },
+  {
+   "id": "IP-008",
+   "full": "Finance Service Center Internship Program",
+   "title": "Finance Service Center",
+   "dept": "Finance · Service Center",
+   "location": "Cairo HQ",
+   "purpose": "Get practical exposure to the finance activities behind service revenue, spare parts, warranties and product returns.",
+   "duties": [
+    "Support transaction checks and organize documents for service-center accounting activities.",
+    "Help prepare reconciliations and follow up on open items, credit notes and adjustments.",
+    "Maintain control trackers and assist with month-end and audit support files."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get practical exposure to the finance work behind service revenue, spare parts, warranties and returns. You’ll support document checks, basic reconciliations and organized recordkeeping in a real service-center environment."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support service-center accounting through transaction checks, reconciliation preparation and follow-up on open items. You’ll contribute to month-end activities and learn how finance controls connect with daily service operations."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Work with the finance service-center team on accounting records, credit-note follow-up and control trackers. You’ll help prepare clean support files for closing and audit activities while gaining practical operational-finance experience."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Accounting, Finance, Commerce or a related field.",
+    "Detail-focused, organized and comfortable working with Excel, records and deadlines."
+   ]
+  },
+  {
+   "id": "IP-009",
+   "full": "Tax Internship Program",
+   "title": "Tax",
+   "dept": "Finance · Tax",
+   "location": "Cairo HQ",
+   "purpose": "Learn the basics of tax compliance through real documentation, reconciliations and filing support within the finance team.",
+   "duties": [
+    "Help prepare tax schedules, working papers and supporting documentation.",
+    "Support value-added tax, withholding tax and other tax reconciliations.",
+    "Organize tax records and track pending documents, queries and submission dates."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Build a practical foundation in tax compliance by helping organize working papers, supporting schedules and reconciliation files. You’ll learn how accurate documentation and deadline tracking support the wider finance team."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support tax schedules, value-added tax and withholding-tax reconciliations, document collection and filing preparation. You’ll gain deeper exposure to Egyptian tax processes while owning clear trackers and well-organized support files."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the tax team for a six-month placement focused on reconciliations, supporting documents and submission follow-up. You’ll help keep records audit-ready and build practical knowledge of compliance requirements and finance controls."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Accounting, Finance, Commerce or a related field.",
+    "Strong attention to detail, Excel basics and an interest in Egyptian tax and compliance work."
+   ]
+  },
+  {
+   "id": "IP-010",
+   "full": "Trade Marketing Internship Program – Delta",
+   "title": "Trade Marketing – Delta",
+   "dept": "Marketing · Trade Marketing · Delta",
+   "location": "Delta",
+   "purpose": "Experience how brands show up in stores by supporting visibility, promotional displays and retail execution across the Delta region.",
+   "duties": [
+    "Join selected store visits and support checks against planograms and promotion guidelines.",
+    "Help track product availability, price labels, display gaps and competitor activity.",
+    "Organize field photos and observations and follow up on agreed corrective actions."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "See how brands come to life in stores across the Delta region. You’ll join selected visits, support display and availability checks, and help turn field photos and observations into useful updates."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support retail-execution activities across the Delta through store-visit follow-up, planogram checks and competitor tracking. You’ll maintain field updates and learn how trade-marketing plans are executed and improved over time."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Work with the trade-marketing team during a busy retail period, supporting promotional-display checks, availability tracking and corrective-action follow-up. You’ll help keep field insights organized, clear and actionable."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Marketing, Business Administration, Commerce or a related field.",
+    "Comfortable with fieldwork, mobile reporting, communication and basic data tracking."
+   ]
+  },
+  {
+   "id": "IP-011",
+   "full": "Trade Marketing Internship Program – Upper Egypt",
+   "title": "Trade Marketing – Upper Egypt",
+   "dept": "Marketing · Trade Marketing · Upper Egypt",
+   "location": "Upper Egypt",
+   "purpose": "Experience how brands show up in stores by supporting visibility, promotional displays and retail execution across Upper Egypt.",
+   "duties": [
+    "Join selected store visits and support checks against planograms and promotion guidelines.",
+    "Help track product availability, price labels, display gaps and competitor activity.",
+    "Organize field photos and observations and follow up on agreed corrective actions."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get hands-on retail exposure across Upper Egypt by supporting store visits, product-visibility checks and competitor observations. You’ll help document what’s happening in the market and share clear updates with the team."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support long-term retail execution through route follow-up, display checks and availability reporting across Upper Egypt. You’ll build field experience and help the team track gaps and actions over a six-month round."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the Upper Egypt trade-marketing team to support seasonal promotions, store execution and field reporting. You’ll organize visit findings, flag display or stock gaps and follow up on agreed actions."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Marketing, Business Administration, Commerce or a related field.",
+    "Comfortable with fieldwork, mobile reporting, communication and basic data tracking."
+   ]
+  },
+  {
+   "id": "IP-012",
+   "full": "Quality Control Internship Program",
+   "title": "Quality Control",
+   "dept": "Service Center · Quality Control",
+   "location": "Cairo HQ",
+   "purpose": "Get practical exposure to repair-quality checks and learn how service teams reduce repeat issues and improve customer outcomes.",
+   "duties": [
+    "Support inspections of completed repairs using approved quality checklists.",
+    "Document defects clearly and help track required rework with technical teams.",
+    "Organize recurring-failure data and contribute ideas that improve repair quality."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get an introduction to service-quality checks by supporting inspections of completed repairs and recording findings against approved checklists. You’ll develop a sharp eye for detail and learn how quality affects customer experience."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support repair inspections, defect documentation and rework follow-up over a six-month placement. You’ll help analyze recurring issues and build practical knowledge of technical quality, testing and service improvement."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Work with the quality team to review repaired products, track defects and organize recurring-failure data. You’ll contribute to practical improvement ideas while building stronger technical reporting and problem-solving skills."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Engineering, Mechatronics, Electronics or a related technical field.",
+    "Careful observer with an interest in testing, technical problem-solving and clear reporting."
+   ]
+  },
+  {
+   "id": "IP-013",
+   "full": "Logistics Internship Program",
+   "title": "Logistics",
+   "dept": "Supply Chain · Logistics",
+   "location": "Cairo HQ",
+   "purpose": "Learn how products move from warehouse to destination through daily dispatch planning, transport coordination and delivery follow-up.",
+   "duties": [
+    "Help update dispatch plans and coordinate shipment information with warehouses and receiving teams.",
+    "Check delivery documents and support tracking of inventory handovers and transport issues.",
+    "Prepare simple performance updates covering delivery timing, damages and open claims."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get a practical introduction to dispatch planning, delivery documents and shipment follow-up. You’ll support daily coordination between warehouses, transport providers and receiving teams in a fast-moving operation."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support shipment planning, transport coordination and delivery-performance tracking across a full six-month cycle. You’ll help maintain accurate documents, follow up on issues and learn how logistics teams balance timing, cost and service."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the logistics team during the second half of the year to support dispatches, inventory handovers and transport-issue tracking. You’ll prepare clear updates and help follow open discrepancies, damages and claims through closure."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Logistics, Supply Chain Management, Business Administration or a related field.",
+    "Organized, data-aware and comfortable communicating with multiple teams in a fast-paced environment."
+   ]
+  },
+  {
+   "id": "IP-014",
+   "full": "Customer Operations Internship Program – Dispensers",
+   "title": "Customer Operations – Dispensers",
+   "dept": "Service Center · Customer Operations",
+   "location": "Cairo HQ",
+   "purpose": "Learn how customer service cases move from first contact to closure while supporting a smooth and reliable dispenser-service experience.",
+   "duties": [
+    "Help log complete customer requests and keep service-case records accurate and current.",
+    "Support technician scheduling, appointment coordination and internal follow-up.",
+    "Prepare customer updates and flag overdue or unresolved cases to the responsible team."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Learn how customer service cases move from first contact to closure. You’ll help log requests, support appointment coordination and keep case updates accurate while building professional communication and service skills."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support customer-case management over a six-month placement by maintaining records, coordinating service appointments and following up with internal teams. You’ll help keep customers informed and flag cases that need extra attention."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the customer-operations team to support dispenser-service requests, technician scheduling and case follow-up. You’ll take ownership of accurate updates and help move overdue or unresolved cases toward a smooth closure."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Business Administration, Commerce, Communications or a related field.",
+    "Strong communication, empathy, organization and confidence using digital systems and trackers."
+   ]
+  },
+  {
+   "id": "IP-015",
+   "full": "E-commerce Internship Program",
+   "title": "E-commerce",
+   "dept": "Digital Marketing · E-commerce",
+   "location": "Cairo HQ",
+   "purpose": "Get a front-row view of online retail by supporting product content, promotions, order flow and e-commerce performance tracking.",
+   "duties": [
+    "Help update product listings, pricing, promotions and campaign information across online channels.",
+    "Track orders and support follow-up on fulfillment, cancellation and return exceptions.",
+    "Prepare simple updates on sales, conversion, product availability and platform performance."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get a front-row view of online retail by supporting product listings, promotions and order tracking. You’ll work with real platform data and learn how content, availability and fulfillment shape the digital customer journey."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support e-commerce operations across product content, pricing, campaigns and order follow-up. Over six months, you’ll help track sales and conversion performance, resolve exceptions and build practical digital-commercial skills."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the e-commerce team during a key trading period to support online promotions, product availability and fulfillment tracking. You’ll help keep listings accurate, flag order issues and turn performance data into clear updates."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Marketing, Business Administration, E-commerce or a related field.",
+    "Digitally curious with strong attention to detail, Excel basics and an interest in online customer journeys."
+   ]
+  },
+  {
+   "id": "IP-016",
+   "full": "Talent Acquisition Internship Program",
+   "title": "Talent Acquisition",
+   "dept": "Human Resources · Talent Acquisition",
+   "location": "Cairo HQ",
+   "purpose": "Learn how hiring works end to end while helping the recruitment team deliver a smooth and respectful candidate experience.",
+   "duties": [
+    "Support sourcing, application screening and candidate-list preparation for approved vacancies.",
+    "Help coordinate interviews and keep candidates and hiring teams updated.",
+    "Maintain accurate recruitment records and organize talent pools and sourcing data."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Get a practical introduction to recruitment by supporting candidate sourcing, application screening and interview coordination. You’ll learn how to communicate professionally, organize hiring data and create a smooth candidate experience."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support end-to-end recruitment activities across a six-month placement, including sourcing, screening, scheduling and recruitment-record updates. You’ll build stakeholder skills and help keep candidates informed throughout the process."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Work with the talent-acquisition team on active vacancies, candidate communication and talent-pool organization. You’ll support hiring follow-up, maintain accurate records and gain real exposure to how teams attract and select talent."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Human Resources, Business Administration, Psychology or a related field.",
+    "People-focused, organized and confident communicating professionally while handling personal data responsibly."
+   ]
+  },
+  {
+   "id": "IP-017",
+   "full": "Technical Drawing Internship Program",
+   "title": "Technical Drawing",
+   "dept": "Research and Development · Technical Drawing",
+   "location": "Cairo HQ",
+   "purpose": "Build practical CAD experience by supporting the drawings and technical documents used in product design, prototyping and manufacturing.",
+   "duties": [
+    "Help prepare and update two-dimensional or three-dimensional drawings under engineer supervision.",
+    "Support bills of materials and production-ready technical documentation.",
+    "Maintain revision records and help close drawing comments and technical clarifications."
+   ],
+   "tracks": [
+    {
+     "name": "Summer Internship",
+     "months": "July–September",
+     "who": "Open to undergraduate students in Year 1, Year 2 or Year 3.",
+     "desc": "Build practical CAD experience by supporting drawing updates, bills of materials and revision records under engineer supervision. You’ll connect classroom knowledge with real product-design and manufacturing documentation."
+    },
+    {
+     "name": "Winter Internship – Round 1",
+     "months": "January–June",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Support the preparation and revision of technical drawings across a six-month engineering placement. You’ll help maintain controlled documentation, respond to drawing comments and strengthen your AutoCAD, dimensioning and manufacturing-drawing skills."
+    },
+    {
+     "name": "Winter Internship – Round 2",
+     "months": "July–December",
+     "who": "Open to final-year students and recent graduates.",
+     "desc": "Join the technical-drawing team to support production-ready drawings, bills of materials and revision control. You’ll work closely with engineers, help close technical clarifications and build a stronger portfolio of practical CAD work."
+    }
+   ],
+   "reqs": [
+    "Relevant majors include Mechanical Engineering, Production Engineering or a related technical field.",
+    "Basic AutoCAD knowledge is required; SolidWorks exposure and an understanding of dimensions and tolerances are a plus."
+   ]
+  }
+ ]
+}
