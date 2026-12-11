@@ -16,7 +16,7 @@ add_to_apps_screen = [
 	}
 ]
 
-# Public candidate portal: /careers (also /expo)
+# Public candidate portal: /rfare (booth QR), also /careers and /expo
 page_renderer = ["tfair.web_app.PortalRenderer"]
 
 # Installation

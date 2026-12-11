@@ -1,7 +1,7 @@
 # Copyright (c) 2026, Tank Group and contributors
 # For license information, please see license.txt
 
-"""Serves the candidate portal at /careers (and /expo). The booth QR code points here."""
+"""Serves the candidate portal at /rfare (the booth QR code points here), also /careers and /expo."""
 
 import json
 import os
@@ -13,7 +13,7 @@ from werkzeug.wrappers import Response
 import tfair
 from tfair.api import get_boot
 
-PATHS = ("careers", "expo")
+PATHS = ("rfare", "careers", "expo")
 ASSETS = "/assets/tfair/portal"
 
 

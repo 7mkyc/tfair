@@ -2,7 +2,7 @@
 
 A Frappe / ERPNext app for Tank's booth at career fairs (first used at AmCham Career Expo 2026, 11–12 December).
 
-Candidates scan the booth QR code → open **`/careers`** → browse **2026 open roles**, the **2027 future talent pool** or **internships** → apply with their details and CV → get a reference number (e.g. `TNK-26-00001`).
+Candidates scan the booth QR code → open **`/rfare`** → browse **2026 open roles**, the **2027 future talent pool** or **internships** → apply with their details and CV → get a reference number (e.g. `TNK-26-00001`).
 
 Every submission becomes an **Expo Application** record in ERPNext, where HR screens, filters and exports it.
 
@@ -10,7 +10,7 @@ Every submission becomes an **Expo Application** record in ERPNext, where HR scr
 
 | Part | Where |
 |---|---|
-| Portal page (`/careers`, also `/expo`) | `tfair/web_app.py`, `tfair/public/portal/` |
+| Portal page (`/rfare`, also `/careers` and `/expo`) | `tfair/web_app.py`, `tfair/public/portal/` |
 | Job content (roles, talent pool, internships) | `tfair/data/jobs.json` |
 | Submit API (guest, rate-limited) | `tfair/api.py` → `tfair.api.submit` |
 | HR records | DocType **Expo Application** (module *Tank Fair*) |
@@ -25,6 +25,6 @@ Every submission becomes an **Expo Application** record in ERPNext, where HR scr
 1. Frappe Cloud → Benches → your bench → **Apps → Add App** → GitHub → `7mkyc/tfair`, branch `main`.
 2. **Deploy** the bench.
 3. Sites → your site → **Install App** → *Tank Fair*.
-4. Open `https://<your-site>/careers`. Point the booth QR code at this address.
+4. Open `https://tankgroup.f.frappe.cloud/rfare` (the booth QR code points here).
 
 Updating jobs: edit `tfair/data/jobs.json` (it was produced from the HR Word files), push, and redeploy the bench.
