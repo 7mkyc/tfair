@@ -108,7 +108,7 @@ form.apply{margin:16px 0 120px}
 .picked button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;font-size:12.5px;font-weight:600}
 fieldset{border:1px solid var(--line);background:#fff;border-radius:var(--r);padding:16px;margin:14px 0 0}
 legend{font-weight:700;padding:0 6px;font-size:14px}
-legend span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;margin-right:6px}
+legend span:first-child{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;margin-right:6px}
 .f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media (max-width:620px){.f2{grid-template-columns:1fr}}
 label.fld{display:block;font-size:13px;font-weight:600;margin-top:12px}
@@ -122,13 +122,13 @@ label.fld .opt{font-weight:400;color:var(--muted)}
 .fld.bad input,.fld.bad select{border-color:var(--err)}
 .fld .er{display:none;color:var(--err);font-weight:500;font-size:12px;margin-top:4px}
 .fld.bad .er{display:block}
-.drop{margin-top:5px;border:1.5px dashed #b8c6d3;border-radius:12px;padding:16px;text-align:center;cursor:pointer;background:#fafcfe;font-weight:400}
+.drop{display:block;margin-top:5px;border:1.5px dashed #b8c6d3;border-radius:12px;padding:16px;text-align:center;cursor:pointer;background:#fafcfe;font-weight:400}
 .drop.has{border-style:solid;border-color:var(--ok);background:#f2faf6;text-align:left}
 .drop input{display:none}
 .drop .big{font-size:22px}
 .drop small{display:block;color:var(--muted)}
 .fld.bad .drop{border-color:var(--err)}
-.consent{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:13.5px;font-weight:400}
+.consent,label.fld.consent{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:13.5px;font-weight:400}
 .consent input{margin-top:3px;width:18px;height:18px;accent-color:var(--blue);flex:none}
 .privacy{font-size:12.5px;color:#3b4b5a;background:#f6f8fa;border-radius:10px;padding:10px 12px;max-height:150px;overflow:auto}
 .privacy p{margin:0 0 6px}
