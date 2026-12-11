@@ -18,7 +18,6 @@ header.top .wrap{display:flex;align-items:center;gap:12px;height:58px}
 .top .ttl{font-weight:600;font-size:14px;color:var(--muted)}
 .top .sp{flex:1}
 .badge{font-size:12px;font-weight:600;color:var(--blue);background:#e8f3fb;border-radius:99px;padding:4px 10px;white-space:nowrap}
-.hrbtn{border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 12px;font-size:12.5px;font-weight:600;cursor:pointer;color:var(--muted)}
 
 /* hero */
 .hero{background:var(--grad);color:#fff;padding:28px 0 64px;position:relative;overflow:hidden}

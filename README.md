@@ -14,6 +14,7 @@ Every submission becomes an **Expo Application** record in ERPNext, where HR scr
 | Job content (roles, talent pool, internships) | `tfair/data/jobs.json` |
 | Submit API (guest, rate-limited) | `tfair/api.py` → `tfair.api.submit` |
 | HR records | DocType **Expo Application** (module *Tank Fair*) |
+| Live dashboard (, password) | , API  |
 
 - CV (required), supporting file, photo and 30–60 s voice intro are saved as **private** attachments.
 - The National ID is stored **encrypted** (Password field). Lists show only a masked copy, and a keyed hash flags **possible duplicates**.
@@ -26,5 +27,7 @@ Every submission becomes an **Expo Application** record in ERPNext, where HR scr
 2. **Deploy** the bench.
 3. Sites → your site → **Install App** → *Tank Fair*.
 4. Open `https://tankgroup.f.frappe.cloud/rfare` (the booth QR code points here).
+
+Live dashboard: set a password in **Tank Fair Settings** (), then open  on any screen. It refreshes every 10 seconds. Changing the password signs everyone out. HR users signed in to ERPNext open it without the password.
 
 Updating jobs: edit `tfair/data/jobs.json` (it was produced from the HR Word files), push, and redeploy the bench.

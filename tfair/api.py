@@ -13,6 +13,7 @@ import hmac
 import json
 import os
 import re
+import time
 from functools import lru_cache
 
 import frappe
@@ -205,4 +206,113 @@ def submit():
 		"cv": checked["cv"][1] if "cv" in checked else "",
 		"email": email,
 		"future": bool(doc.talent_pool_opt_in),
+	}
+
+
+# ---------------------------------------------------------------- live dashboard (/rfare/dashboard)
+
+SETTINGS = "Tank Fair Settings"
+DASH_TTL = 12 * 3600  # a sign-in lasts 12 hours on that device
+
+
+def _dashboard_password():
+	from frappe.utils.password import get_decrypted_password
+
+	return get_decrypted_password(SETTINGS, SETTINGS, "dashboard_password", raise_exception=False) or ""
+
+
+def _sign(exp, password):
+	pw_key = hashlib.sha256(password.encode()).hexdigest()
+	return hmac.new(get_encryption_key().encode(), f"dash:{exp}:{pw_key}".encode(), hashlib.sha256).hexdigest()
+
+
+def _check_token(token):
+	if is_hr():
+		return
+	password = _dashboard_password()
+	try:
+		exp, sig = (token or "").split(".", 1)
+		ok = password and int(exp) > int(time.time()) and hmac.compare_digest(sig, _sign(int(exp), password))
+	except ValueError:
+		ok = False
+	if not ok:
+		frappe.throw(_("Please sign in again."), frappe.AuthenticationError)
+
+
+@frappe.whitelist(allow_guest=True, methods=["POST"])
+@rate_limit(limit=10, seconds=300)
+def dashboard_login(password=None):
+	expected = _dashboard_password()
+	if not expected:
+		fail("The dashboard password is not set yet. Set it in Tank Fair Settings.")
+	if not hmac.compare_digest((password or "").encode(), expected.encode()):
+		fail("Wrong password.")
+	exp = int(time.time()) + DASH_TTL
+	return {"token": f"{exp}.{_sign(exp, expected)}"}
+
+
+def _top(counter, n=None):
+	items = sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))
+	return [{"label": k, "count": v} for k, v in (items[:n] if n else items)]
+
+
+@frappe.whitelist(allow_guest=True, methods=["POST"])
+@rate_limit(limit=1200, seconds=60)
+def dashboard_stats(token=None):
+	_check_token(token)
+	from collections import Counter
+
+	from frappe.utils import add_to_date, get_datetime, now_datetime
+
+	rows = frappe.get_all(
+		DOCTYPE,
+		fields=[
+			"name", "creation", "applicant_name", "opportunity_type", "department", "job_title",
+			"career_level", "governorate", "talent_pool_opt_in", "possible_duplicate",
+		],
+		order_by="creation desc",
+		limit_page_length=0,
+	)
+	now = now_datetime()
+	today = now.date()
+	hour_ago = add_to_date(now, hours=-1)
+	types, depts, jobs, levels, govs, hours = Counter(), Counter(), Counter(), Counter(), Counter(), Counter()
+	today_n = last_hour = opt_in = dups = 0
+	for r in rows:
+		c = get_datetime(r.creation)
+		types[r.opportunity_type or "Other"] += 1
+		depts[r.department or "Other"] += 1
+		jobs[r.job_title or "Other"] += 1
+		levels[r.career_level or "Not given"] += 1
+		govs[r.governorate or "Not given"] += 1
+		opt_in += 1 if r.talent_pool_opt_in else 0
+		dups += 1 if r.possible_duplicate else 0
+		if c.date() == today:
+			today_n += 1
+			hours[c.hour] += 1
+		if c >= hour_ago:
+			last_hour += 1
+	return {
+		"total": len(rows),
+		"today": today_n,
+		"last_hour": last_hour,
+		"opt_in": opt_in,
+		"duplicates": dups,
+		"by_type": {t: types.get(t, 0) for t in ("2026 Role", "2027 Talent Pool", "Internship")},
+		"by_function": _top(depts),
+		"top_roles": _top(jobs, 10),
+		"by_level": _top(levels),
+		"by_residence": _top(govs, 8),
+		"per_hour": [{"hour": h, "count": hours[h]} for h in sorted(hours)],
+		"latest": [
+			{
+				"ref": r.name,
+				"first_name": (r.applicant_name or "").split(" ")[0],
+				"role": r.job_title,
+				"at": str(r.creation)[11:16],
+				"date": str(r.creation)[:10],
+			}
+			for r in rows[:8]
+		],
+		"server_time": now.strftime("%H:%M:%S"),
 	}

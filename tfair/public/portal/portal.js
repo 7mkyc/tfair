@@ -355,7 +355,7 @@ function route(){
   if(ROUTES[p[0]]) return p[1]?detail(p[0],p[1]):list(p[0]);
   if(p[0]==='apply') return applyForm(p[1],p[2],p[3]);
   if(p[0]==='done') return done();
-  if(p[0]==='hr'){ location.href='/app/expo-application'; return; }
+  
   home();
 }
 addEventListener('hashchange',route); route();

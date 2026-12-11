@@ -1,0 +1,41 @@
+{
+ "actions": [],
+ "creation": "2026-12-12 09:00:00.000000",
+ "description": "Settings for the career-fair portal. The dashboard password opens the live dashboard at /rfare/dashboard.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "dashboard_password",
+  "dashboard_help"
+ ],
+ "fields": [
+  {
+   "fieldname": "dashboard_password",
+   "fieldtype": "Password",
+   "label": "Dashboard Password",
+   "description": "Anyone with this password can open the live dashboard (counts and latest applicants' first names). Change it to log everyone out."
+  },
+  {
+   "fieldname": "dashboard_help",
+   "fieldtype": "HTML",
+   "label": "Dashboard Link",
+   "options": "<p>Live dashboard: <a href=\"/rfare/dashboard\" target=\"_blank\">/rfare/dashboard</a></p>"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-12 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tank Fair",
+ "name": "Tank Fair Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {"role": "System Manager", "read": 1, "write": 1, "create": 1, "print": 1, "email": 1, "share": 1},
+  {"role": "HR Manager", "read": 1, "write": 1, "create": 1, "print": 1, "email": 1, "share": 1}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
