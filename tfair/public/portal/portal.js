@@ -185,7 +185,8 @@ function applyForm(route,id,trk){
           <select name="gov"><option value="">Select…</option>${GOVS.map(g=>`<option>${g}</option>`).join('')}</select>
           <div class="er">Please choose where you live.</div></label>
         <label class="fld" id="f-nid">National ID number
-          <input name="nid" inputmode="numeric" maxlength="14" placeholder="14 digits" autocomplete="off">
+          <input name="nid" inputmode="numeric" maxlength="20" placeholder="14 digits" autocomplete="off">
+          <div class="hint" id="nidcount">0 / 14 digits</div>
           <div class="hint">Only used to avoid duplicate profiles — never in hiring decisions.</div>
           <div class="er">National ID must be exactly 14 digits.</div></label>
       </div>
@@ -195,10 +196,10 @@ function applyForm(route,id,trk){
     </fieldset>
 
     <fieldset><legend><span>2</span>Documents &amp; privacy</legend>
-      <div class="fld" id="f-cv">CV
+      <div class="fld" id="f-cv">CV <span class="opt">(optional)</span>
         <label class="drop" id="cvdrop"><input type="file" name="cv" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg">
           <div class="big">📄</div><b>Tap to upload your CV</b><small>PDF, DOC, DOCX, PNG or JPEG · up to 10 MB</small></label>
-        <div class="er" id="cver">Please upload your CV.</div></div>
+      </div>
       <div class="fld" style="margin-top:12px">Supporting file <span class="opt">(optional — cover letter, recommendation, certificate)</span>
         <label class="drop" id="supdrop"><input type="file" name="sup" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg">
           <b>+ Add a file</b><small>Up to 10 MB</small></label></div>
@@ -265,15 +266,17 @@ function applyForm(route,id,trk){
     }catch(e){ $('#recst').textContent='Microphone not available on this device — you can skip this.'; }
   };
 
+  // National ID: accept Arabic digits, ignore spaces/dashes, show a live count
+  const nidVal=()=>F.elements.nid.value.replace(/[\u0660-\u0669]/g,d=>d.charCodeAt(0)-0x660).replace(/[\u06F0-\u06F9]/g,d=>d.charCodeAt(0)-0x6F0).replace(/\D/g,'');
+  F.elements.nid.addEventListener('input',()=>{const n=nidVal().length; const c=$('#nidcount'); c.textContent=n===14?'✓ 14 digits — OK':n+' / 14 digits'; c.style.color=n===14?'var(--ok)':n>14?'var(--err)':'';});
   const rules = {
     role:   ()=>!!F.elements.role.value,
     name:   ()=>/^[A-Za-z][A-Za-z.'-]*(\s+[A-Za-z][A-Za-z.'-]*){2,}$/.test(F.elements.name.value.trim()),
     mobile: ()=>/^(\+?20|0)?1[0125]\d{8}$/.test(F.elements.mobile.value.replace(/[\s-]/g,'')),
     email:  ()=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(F.elements.email.value.trim()),
     gov:    ()=>!!F.elements.gov.value,
-    nid:    ()=>/^[23]\d{13}$/.test(F.elements.nid.value.trim()),
+    nid:    ()=>/^\d{14}$/.test(nidVal()),
     level:  ()=>!!F.elements.level.value,
-    cv:     ()=>!!files.cv,
     ack:    ()=>F.elements.ack.checked
   };
   let tried=false;
@@ -297,7 +300,7 @@ function applyForm(route,id,trk){
     fd.append('route',k); fd.append('job_id',i); fd.append('track',k==='intern'?(E.track.value||'0'):'');
     fd.append('applicant_name',E.name.value.trim().replace(/\s+/g,' '));
     fd.append('mobile',E.mobile.value.replace(/[\s-]/g,'')); fd.append('email',E.email.value.trim());
-    fd.append('governorate',E.gov.value); fd.append('national_id',E.nid.value.trim()); fd.append('career_level',E.level.value);
+    fd.append('governorate',E.gov.value); fd.append('national_id',nidVal()); fd.append('career_level',E.level.value);
     fd.append('linkedin',E.linkedin.value.trim()); fd.append('organization',E.org.value.trim());
     fd.append('privacy_ack',E.ack.checked?1:0); fd.append('talent_pool_opt_in',E.future.checked?1:0);
     if(files.cv) fd.append('cv',files.cv,files.cv.name);
@@ -331,7 +334,7 @@ function done(){
     <div class="sum">
       <div><span>Applied for</span><b style="text-align:right">${esc(r.role)}</b></div>
       ${r.track?`<div><span>Track</span><b>${esc(r.track)}</b></div>`:''}
-      <div><span>CV</span><b style="text-align:right;overflow:hidden;text-overflow:ellipsis">${esc(r.cv)}</b></div>
+      ${r.cv?`<div><span>CV</span><b style="text-align:right;overflow:hidden;text-overflow:ellipsis">${esc(r.cv)}</b></div>`:""}
       <div><span>Confirmation to</span><b>${esc(r.email)}</b></div>
       <div><span>Future roles</span><b>${r.future?'Yes, keep me in the pool':'This role only'}</b></div>
     </div>

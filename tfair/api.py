@@ -35,7 +35,7 @@ GOVERNORATES = {
 MB = 1024 * 1024
 FILES = {
 	# form key: (doctype field, allowed extensions, max size, required)
-	"cv": ("cv", {"pdf", "doc", "docx", "png", "jpg", "jpeg"}, 10 * MB, True),
+	"cv": ("cv", {"pdf", "doc", "docx", "png", "jpg", "jpeg"}, 10 * MB, False),
 	"supporting": ("supporting_document", {"pdf", "doc", "docx", "png", "jpg", "jpeg"}, 10 * MB, False),
 	"photo": ("photo", {"png", "jpg", "jpeg", "webp", "heic"}, 5 * MB, False),
 	"voice": ("voice_intro", {"webm", "ogg", "mp4", "m4a", "mpeg", "mp3", "wav", "aac"}, 10 * MB, False),
@@ -44,7 +44,8 @@ FILES = {
 NAME_RE = re.compile(r"^[A-Za-z][A-Za-z.'-]*(\s+[A-Za-z][A-Za-z.'-]*){2,}$")
 MOBILE_RE = re.compile(r"^(?:\+?20|0)?(1[0125]\d{8})$")
 EMAIL_RE = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]{2,}$")
-NID_RE = re.compile(r"^[23]\d{13}$")
+ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+NID_RE = re.compile(r"^\d{14}$")
 
 
 @lru_cache(maxsize=1)
@@ -130,15 +131,13 @@ def submit():
 	level = clean(f.get("career_level"))
 	if level not in LEVELS:
 		fail("Please choose your career level.")
-	nid = clean(f.get("national_id"), 20)
+	nid = re.sub(r"\D", "", (f.get("national_id") or "").translate(ARABIC_DIGITS))[:20]
 	if not NID_RE.match(nid):
 		fail("National ID must be exactly 14 digits.")
 	if str(f.get("privacy_ack")) != "1":
 		fail("Please accept the privacy notice.")
 
 	uploads = frappe.request.files if frappe.request else {}
-	if not uploads.get("cv"):
-		fail("Please upload your CV.")
 	checked = {}
 	for key, (field, exts, limit, _req) in FILES.items():
 		up = uploads.get(key)
@@ -203,7 +202,7 @@ def submit():
 		"name": name,
 		"role": doc.job_title,
 		"track": track,
-		"cv": checked["cv"][1],
+		"cv": checked["cv"][1] if "cv" in checked else "",
 		"email": email,
 		"future": bool(doc.talent_pool_opt_in),
 	}
