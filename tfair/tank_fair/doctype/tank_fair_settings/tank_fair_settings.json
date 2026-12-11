@@ -6,7 +6,12 @@
  "engine": "InnoDB",
  "field_order": [
   "dashboard_password",
-  "dashboard_help"
+  "dashboard_help",
+  "section_telegram",
+  "telegram_enabled",
+  "telegram_bot_token",
+  "telegram_chat_id",
+  "telegram_include_mobile"
  ],
  "fields": [
   {
@@ -20,19 +25,67 @@
    "fieldtype": "HTML",
    "label": "Dashboard Link",
    "options": "<p>Live dashboard: <a href=\"/rfare/dashboard\" target=\"_blank\">/rfare/dashboard</a></p>"
+  },
+  {
+   "fieldname": "section_telegram",
+   "fieldtype": "Section Break",
+   "label": "Telegram Notifications"
+  },
+  {
+   "fieldname": "telegram_enabled",
+   "fieldtype": "Check",
+   "label": "Send a Telegram message for every new application",
+   "default": "0"
+  },
+  {
+   "fieldname": "telegram_bot_token",
+   "fieldtype": "Password",
+   "label": "Bot Token",
+   "depends_on": "telegram_enabled",
+   "description": "From @BotFather in Telegram: /newbot, then copy the token it gives you."
+  },
+  {
+   "fieldname": "telegram_chat_id",
+   "fieldtype": "Data",
+   "label": "Chat ID",
+   "depends_on": "telegram_enabled",
+   "description": "Send any message to your bot (or add it to your HR group and write there), then click <b>Find Chat ID</b> above."
+  },
+  {
+   "fieldname": "telegram_include_mobile",
+   "fieldtype": "Check",
+   "label": "Include the applicant's mobile number in the message",
+   "default": "0",
+   "depends_on": "telegram_enabled"
   }
  ],
  "index_web_pages_for_search": 0,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-12 09:00:00.000000",
+ "modified": "2026-12-12 12:00:00.000000",
  "modified_by": "Administrator",
  "module": "Tank Fair",
  "name": "Tank Fair Settings",
  "owner": "Administrator",
  "permissions": [
-  {"role": "System Manager", "read": 1, "write": 1, "create": 1, "print": 1, "email": 1, "share": 1},
-  {"role": "HR Manager", "read": 1, "write": 1, "create": 1, "print": 1, "email": 1, "share": 1}
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
  ],
  "sort_field": "modified",
  "sort_order": "DESC",

@@ -198,6 +198,13 @@ def submit():
 		).insert(ignore_permissions=True)
 		doc.db_set(field, fdoc.file_url, update_modified=False)
 
+	try:  # a Telegram problem must never block a candidate's submission
+		from tfair.telegram import queue_notification
+
+		queue_notification(doc.name)
+	except Exception:
+		frappe.log_error(title="Tank Fair: could not queue Telegram message", message=frappe.get_traceback())
+
 	return {
 		"ref": doc.name,
 		"name": name,

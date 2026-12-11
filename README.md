@@ -30,4 +30,6 @@ Every submission becomes an **Expo Application** record in ERPNext, where HR scr
 
 Live dashboard: set a password in **Tank Fair Settings** (`/app/tank-fair-settings`), then open `/rfare/dashboard` on any screen. It refreshes every 10 seconds. Changing the password signs everyone out. HR users signed in to ERPNext open it without the password.
 
+Telegram: in **Tank Fair Settings**, tick *Send a Telegram message for every new application*, paste the bot token from @BotFather, send the bot a message, click **Telegram > Find Chat ID**, then **Send Test Message**. After that every submission is announced automatically (never with the National ID).
+
 Updating jobs: edit `tfair/data/jobs.json` (it was produced from the HR Word files), push, and redeploy the bench.
