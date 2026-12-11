@@ -14,9 +14,9 @@ Every submission becomes an **Expo Application** record in ERPNext, where HR scr
 | Job content (roles, talent pool, internships) | `tfair/data/jobs.json` |
 | Submit API (guest, rate-limited) | `tfair/api.py` → `tfair.api.submit` |
 | HR records | DocType **Expo Application** (module *Tank Fair*) |
-| Live dashboard (, password) | , API  |
+| Live dashboard (`/rfare/dashboard`, password) | `tfair/public/portal/dashboard.*`, API `tfair.api.dashboard_*` |
 
-- CV (required), supporting file, photo and 30–60 s voice intro are saved as **private** attachments.
+- CV, supporting file, photo and 30–60 s voice intro are saved as **private** attachments.
 - The National ID is stored **encrypted** (Password field). Lists show only a masked copy, and a keyed hash flags **possible duplicates**.
 - Access: HR Manager, HR User, System Manager.
 - Export: Expo Application → Report view → Menu → Export (Excel / CSV).
@@ -28,6 +28,6 @@ Every submission becomes an **Expo Application** record in ERPNext, where HR scr
 3. Sites → your site → **Install App** → *Tank Fair*.
 4. Open `https://tankgroup.f.frappe.cloud/rfare` (the booth QR code points here).
 
-Live dashboard: set a password in **Tank Fair Settings** (), then open  on any screen. It refreshes every 10 seconds. Changing the password signs everyone out. HR users signed in to ERPNext open it without the password.
+Live dashboard: set a password in **Tank Fair Settings** (`/app/tank-fair-settings`), then open `/rfare/dashboard` on any screen. It refreshes every 10 seconds. Changing the password signs everyone out. HR users signed in to ERPNext open it without the password.
 
 Updating jobs: edit `tfair/data/jobs.json` (it was produced from the HR Word files), push, and redeploy the bench.
