@@ -19,16 +19,16 @@ function go(h){ location.hash = h; }
 function toast(t){ const el=$('#toast'); el.textContent=t; el.classList.add('on'); setTimeout(()=>el.classList.remove('on'),2200); }
 function find(route,id){ return ROUTES[route]?.items.find(x=>x.id===id); }
 function itemMeta(route,it){
-  if(route==='roles') return `<span class="tag b">${esc(it.dept)}</span><span class="tag">📍 ${esc(it.location)}</span><span class="tag">${esc(it.id)}</span>`;
-  if(route==='pool') return `<span class="tag g">Talent Pool 2027</span><span class="tag">Fresh grads & experienced</span>`;
-  return `<span class="tag o">${esc(it.dept)}</span><span class="tag">📍 ${esc(it.location)}</span><span class="tag">3 tracks</span>`;
+  if(route==='roles') return `<span class="tag b">${esc(it.dept)}</span>${it.location?`<span class="tag">📍 ${esc(it.location)}</span>`:''}<span class="tag">${esc(it.id)}</span>`;
+  if(route==='pool') return `<span class="tag g">Talent Pool 2027</span><span class="tag">${esc(it.dept)}</span>${it.location?`<span class="tag">📍 ${esc(it.location)}</span>`:''}`;
+  return `<span class="tag o">${esc(it.dept)}</span>${it.location?`<span class="tag">📍 ${esc(it.location)}</span>`:''}<span class="tag">${it.tracks.length} ${it.tracks.length===1?'track':'tracks'}</span>`;
 }
-function cardTitle(route,it){ return route==='pool' ? `Future Opportunities – ${it.title}` : route==='intern' ? `${it.title} Internship` : it.title; }
+function cardTitle(route,it){ return route==='intern' ? `${it.title} Internship` : it.title; }
 
 /* ---------- views ---------- */
 function home(){
   const nInt = DATA.internships.reduce((s,p)=>s+p.tracks.length,0);
-  const counts = {roles:`${DATA.vacancies.length} vacancies`, pool:`${DATA.pool.length} functions`, intern:`${DATA.internships.length} programs · ${nInt} placements`};
+  const counts = {roles:`${DATA.vacancies.length} vacancies`, pool:`${DATA.pool.length} opportunities`, intern:`${DATA.internships.length} programs · ${nInt} placements`};
   app.innerHTML = `
   <div class="hero"><div class="wrap">
     <div class="eyebrow">Welcome to the Tank booth 👋</div>
@@ -124,9 +124,9 @@ function detail(route,id){
   const it = find(route,id); if(!it) return go('#/'+route);
   const R = ROUTES[route];
   let body = `<h4>${route==='intern'?'Program overview':'Job purpose'}</h4><p style="margin:0">${esc(it.purpose)}</p>
-    <h4>${route==='intern'?'What you’ll work on':'Key accountabilities'}</h4><ul>${it.duties.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
-  if(it.kpis) body += `<h4>${route==='pool'?'Examples of success measures':'How success is measured'}</h4><ul>${it.kpis.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
-  body += `<h4>${route==='intern'?'Who can apply':'Minimum requirements'}</h4><ul>${it.reqs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+    ${it.duties.length?`<h4>${route==='intern'?'What you’ll work on':'Key accountabilities'}</h4><ul>${it.duties.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`;
+  if(it.kpis&&it.kpis.length) body += `<h4>${route==='pool'?'Examples of success measures':'How success is measured'}</h4><ul>${it.kpis.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  if(it.reqs.length) body += `<h4>${route==='intern'?'Who can apply':'Minimum requirements'}</h4><ul>${it.reqs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
   if(route==='intern') body += `<h4>Choose your track</h4><div class="tracks">${it.tracks.map((t,i)=>`
     <label class="track ${i===0?'on':''}"><input type="radio" name="trk" value="${i}" ${i===0?'checked':''}>
       <div><b>${esc(t.name)} · ${esc(t.months)}</b><small>${esc(t.who)}</small>${t.desc?`<p>${esc(t.desc)}</p>`:''}</div></label>`).join('')}</div>`;
@@ -134,7 +134,7 @@ function detail(route,id){
   app.innerHTML = `
   <div class="pagehead"><div class="wrap"><button class="back" onclick="go('#/${route}')">← ${esc(R.name)}</button></div></div>
   <div class="wrap"><div class="detail">
-    <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap">${itemMeta(route,it)}${route==='roles'?`<span class="tag">${esc(it.section)}</span>`:''}</div>
+    <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap">${itemMeta(route,it)}${route!=='intern'&&it.section?`<span class="tag">${esc(it.section)}</span>`:''}</div>
     <h1>${esc(cardTitle(route,it))}</h1>
     ${body}
   </div></div>
@@ -298,7 +298,7 @@ function applyForm(route,id,trk){
     if(bad){ bad.scrollIntoView({behavior:'smooth',block:'center'}); toast('Please complete the highlighted fields'); return; }
     const E=F.elements, [k,i]=E.role.value.split('|');
     const fd=new FormData();
-    fd.append('route',k); fd.append('job_id',i); fd.append('track',k==='intern'?(E.track.value||'0'):'');
+    fd.append('fair',BOOT.fair||''); fd.append('route',k); fd.append('job_id',i); fd.append('track',k==='intern'?(E.track.value||'0'):'');
     fd.append('applicant_name',E.name.value.trim().replace(/\s+/g,' '));
     fd.append('mobile',E.mobile.value.replace(/[\s-]/g,'')); fd.append('email',E.email.value.trim());
     fd.append('governorate',E.gov.value); fd.append('national_id',nidVal()); fd.append('career_level',E.level.value);

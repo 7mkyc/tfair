@@ -1,6 +1,7 @@
 frappe.ui.form.on("Tank Fair Settings", {
 	refresh(frm) {
 		frm.add_custom_button(__("Open Live Dashboard"), () => window.open("/rfare/dashboard", "_blank"));
+		frm.add_custom_button(__("Manage Jobs and Fairs"), () => window.open("/rfare/admin", "_blank"));
 
 		if (!frm.doc.telegram_enabled) return;
 

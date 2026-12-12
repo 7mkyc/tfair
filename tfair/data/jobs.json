@@ -822,6 +822,154 @@
     "Fresh graduates and experienced professionals are welcome to register. Relevant internships, projects or professional experience can demonstrate your fit.",
     "Teamwork, clear communication and proficiency with the tools relevant to your work."
    ]
+  },
+  {
+   "title": "AI & Automation",
+   "full_title": true,
+   "duties": [
+    "Find tasks and processes that can be simplified with automation or AI tools.",
+    "Support the design, testing and rollout of digital workflows, intelligent reports and practical AI solutions.",
+    "Work with business teams and ICT to connect solutions to approved data and existing systems.",
+    "Measure results, improve user experience and apply data privacy and security practices."
+   ],
+   "reqs": [
+    "A degree in Computer Science, AI, Engineering, Information Systems or a related field.",
+    "Fresh graduates with relevant projects are welcome; experience in automation, data analytics or AI is an advantage.",
+    "Knowledge of Python, SQL, Power Automate, Power BI or similar tools, depending on the area of interest.",
+    "Curiosity, problem-solving skills and the ability to explain technical ideas clearly."
+   ],
+   "kpis": [],
+   "purpose": "Help Tank use smart technology and automation to improve everyday work, make better decisions and solve real business challenges across manufacturing, sales and support teams.",
+   "section": "ICT • Business Process Excellence • Operations",
+   "id": "TP27-16",
+   "dept": "IT"
+  },
+  {
+   "title": "Data Analysis, Migration & Engineering",
+   "full_title": true,
+   "duties": [
+    "Collect, clean and check data from business systems and spreadsheets.",
+    "Create reports and dashboards that help teams understand performance.",
+    "Support data mapping, migration and validation when information moves between systems.",
+    "Maintain accurate data flows and clear documentation with ICT and business teams."
+   ],
+   "reqs": [
+    "A degree in Computer Science, Data Science, Information Systems, Engineering, Statistics or a related field.",
+    "Fresh graduates with analytical projects are welcome; previous data engineering or migration experience is preferred for advanced tracks.",
+    "Strong Excel skills; SQL, Power BI, Python or ETL knowledge are advantages.",
+    "Attention to detail, analytical thinking and an interest in business operations."
+   ],
+   "kpis": [],
+   "purpose": "Help turn business data into clear insights and well-organized information that teams can trust, while supporting reporting, data integration and future ERP-related projects.",
+   "section": "ICT • Finance • Supply Chain • Operations",
+   "id": "TP27-17",
+   "dept": "IT"
+  },
+  {
+   "title": "Cybersecurity & Information Security",
+   "full_title": true,
+   "duties": [
+    "Support checks on access, devices, networks and business applications.",
+    "Assist with vulnerability follow-up, incident reporting and security improvements.",
+    "Help maintain security procedures, records and awareness activities.",
+    "Work with ICT and other teams to keep data and systems protected."
+   ],
+   "reqs": [
+    "A degree in Cybersecurity, IT, Computer Science or a related field.",
+    "Fresh graduates with security projects or training are welcome; relevant work experience is an advantage.",
+    "Understanding of networks, operating systems, access management and basic cybersecurity concepts.",
+    "Knowledge of ISO 27001, security monitoring or cloud security is a plus."
+   ],
+   "kpis": [],
+   "purpose": "Help protect Tank’s information, systems and digital services by identifying risks, supporting safeguards and encouraging safe technology practices.",
+   "section": "ICT • Information Security",
+   "id": "TP27-18",
+   "dept": "IT"
+  },
+  {
+   "title": "Inclusive Career Opportunities | 5% Commitment",
+   "full_title": true,
+   "duties": [
+    "Contribute to the responsibilities of a suitable role aligned with your skills and interests.",
+    "Work with teammates to deliver agreed outcomes and learn on the job.",
+    "Follow relevant quality, safety and confidentiality practices.",
+    "Share any workplace accessibility needs you would like us to consider during recruitment."
+   ],
+   "reqs": [
+    "Open to fresh graduates and experienced professionals with disabilities.",
+    "Qualifications and experience depend on the role and function that best match your profile.",
+    "Relevant skills, motivation and interest in contributing to a team.",
+    "Reasonable workplace accommodations can be discussed confidentially during the recruitment process."
+   ],
+   "kpis": [],
+   "purpose": "Explore suitable career paths across Tank for qualified persons with disabilities. We aim to match skills, interests and experience with meaningful work across our teams.",
+   "section": "Across Tank: Corporate • Commercial • Service Center • Plant",
+   "id": "TP27-19",
+   "dept": "Across Tank",
+   "hide_names": 1
+  },
+  {
+   "title": "Governance, Risk & Compliance (GRC)",
+   "full_title": true,
+   "duties": [
+    "Support policies, procedures, risk registers and internal-control documentation.",
+    "Help teams identify and assess operational, business or technology risks.",
+    "Follow up audit findings and improvement actions with the responsible teams.",
+    "Prepare simple reports that highlight risks, actions and progress."
+   ],
+   "reqs": [
+    "A degree in Business, Accounting, Finance, Law, Information Systems or a related field.",
+    "Fresh graduates with relevant knowledge may apply; experience in audit, controls, risk or compliance is an advantage.",
+    "Strong Excel, communication, documentation and analytical skills.",
+    "Awareness of governance or risk frameworks is a plus."
+   ],
+   "kpis": [],
+   "purpose": "Help Tank work with clear policies, responsible decisions and effective controls, while identifying risks and improving compliance across the business.",
+   "section": "Business Process Excellence • Internal Audit • Legal • ICT",
+   "id": "TP27-20",
+   "dept": "Business Process Excellence"
+  },
+  {
+   "title": "Business Development",
+   "full_title": true,
+   "duties": [
+    "Research market trends, competitors and potential business partners.",
+    "Identify promising opportunities and help build a structured sales or partnership pipeline.",
+    "Support proposals, presentations and coordination with internal teams.",
+    "Track opportunities and suggest ways to improve conversion and growth."
+   ],
+   "reqs": [
+    "A degree in Business, Marketing, Commerce, Economics or a related field.",
+    "Fresh graduates with relevant projects may apply; experience in sales, partnerships, trade or exports is preferred for experienced tracks.",
+    "Good communication, presentation, analysis and English-language skills.",
+    "Knowledge of home appliances, electronics, consumer products or distribution channels is a plus."
+   ],
+   "kpis": [],
+   "purpose": "Explore new customers, markets and partnerships that can help Tank grow its home-solutions business in Egypt and beyond.",
+   "section": "Commercial • Export • Partnerships",
+   "id": "TP27-21",
+   "dept": "Commercial"
+  },
+  {
+   "title": "Engineering – Production, Maintenance & Quality",
+   "full_title": true,
+   "duties": [
+    "Production: support production processes, efficiency, process improvements and safe daily operations.",
+    "Maintenance: help troubleshoot equipment, reduce breakdowns and support preventive maintenance.",
+    "Quality: support inspection, testing, root-cause analysis and continuous improvement of product standards.",
+    "Work with plant teams on technical documentation, safety, problem-solving and improvement projects."
+   ],
+   "reqs": [
+    "A degree in Mechanical, Electrical or Mechatronics Engineering, or a closely related discipline.",
+    "Fresh graduates are welcome; relevant experience in production, maintenance, manufacturing quality or industrial engineering is a plus.",
+    "Comfort with technical drawings, engineering fundamentals and structured problem-solving; PLCs, CAD or quality tools are useful depending on specialization.",
+    "Willingness to work on-site in a manufacturing environment."
+   ],
+   "kpis": [],
+   "purpose": "Build a career in Tank’s manufacturing environment by helping teams produce reliable products, keep equipment running safely and improve product and process quality. Opportunities may suit mechanical, electrical or mechatronics engineering backgrounds.",
+   "section": "Plant • Production • Maintenance • Quality • Industrial Engineering",
+   "id": "TP27-22",
+   "dept": "Industrial Engineering"
   }
  ],
  "poolIntro": "Register your interest in future opportunities with Tank. We may contact you if a suitable opening is confirmed. This posting is an invitation to join our talent pool.",

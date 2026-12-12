@@ -11,7 +11,7 @@ Every submission becomes an **Expo Application** record in ERPNext, where HR scr
 | Part | Where |
 |---|---|
 | Portal page (`/rfare`, also `/careers` and `/expo`) | `tfair/web_app.py`, `tfair/public/portal/` |
-| Job content (roles, talent pool, internships) | `tfair/data/jobs.json` |
+| Job content the first time the app is installed (later edits are made on the site) | `tfair/data/jobs.json` |
 | Submit API (guest, rate-limited) | `tfair/api.py` → `tfair.api.submit` |
 | HR records | DocType **Expo Application** (module *Tank Fair*) |
 | Live dashboard (`/rfare/dashboard`, password) | `tfair/public/portal/dashboard.*`, API `tfair.api.dashboard_*` |
@@ -32,4 +32,4 @@ Live dashboard: set a password in **Tank Fair Settings** (`/app/tank-fair-settin
 
 Telegram: in **Tank Fair Settings**, tick *Send a Telegram message for every new application*, paste the bot token from @BotFather, send the bot a message, click **Telegram > Find Chat ID**, then **Send Test Message**. After that every submission is announced automatically (never with the National ID).
 
-Updating jobs: edit `tfair/data/jobs.json` (it was produced from the HR Word files), push, and redeploy the bench.
+Jobs, fairs and users: `/rfare/admin`. System Managers and HR Managers open it straight from ERPNext and can do everything. Anyone else needs a username and password made in its **Users** tab, with the rights ticked there (add and edit jobs, delete jobs, see the dashboard). Closing a job hides it at once, no deploy. `/rfare` shows the current fair; every other open fair has its own link, `/rfare?fair=<code>`.

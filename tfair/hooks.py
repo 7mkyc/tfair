@@ -21,3 +21,5 @@ page_renderer = ["tfair.web_app.PortalRenderer"]
 
 # Installation
 before_install = "tfair.install.before_install"
+after_install = "tfair.jobs.seed"
+after_migrate = "tfair.jobs.seed"

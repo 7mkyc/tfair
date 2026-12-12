@@ -51,16 +51,20 @@ def notify(name):
 		return
 	d = frappe.get_doc("Expo Application", name)
 	e = lambda v: html.escape(str(v or ""))
+	from tfair.jobs import hidden_name_codes
+
+	private = d.job_code in hidden_name_codes()
+	shown_name = "Name hidden, open the record" if private else e(d.applicant_name)
 	total = frappe.db.count("Expo Application")
 	lines = [
 		f"🆕 <b>New application</b> · #{total}",
 		"",
-		f"👤 <b>{e(d.applicant_name)}</b>",
+		f"👤 <b>{shown_name}</b>",
 		f"💼 {e(d.job_title)}" + (f" — {e(d.internship_track)}" if d.internship_track else ""),
 		f"🏷 {e(d.opportunity_type)} · {e(d.department)}",
 		f"🎓 {e(d.career_level)} · 📍 {e(d.governorate)}",
 	]
-	if s.telegram_include_mobile and d.mobile:
+	if s.telegram_include_mobile and d.mobile and not private:
 		lines.append(f"📞 {e(d.mobile)}")
 	if d.cv:
 		lines.append("📄 CV attached")

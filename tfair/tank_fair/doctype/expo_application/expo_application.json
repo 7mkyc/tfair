@@ -4,7 +4,7 @@
  "autoname": "TNK-.YY.-.#####",
  "naming_rule": "Expression (old style)",
  "creation": "2026-12-11 12:00:00.000000",
- "modified": "2026-12-11 12:00:00.000000",
+ "modified": "2026-12-12 18:00:00.000000",
  "modified_by": "Administrator",
  "owner": "Administrator",
  "description": "One application submitted from the candidate portal (/careers) at a career fair.",
@@ -32,6 +32,7 @@
   "location",
   "internship_track",
   "talent_pool_opt_in",
+  "fair",
   "source",
   "section_documents",
   "cv",
@@ -174,6 +175,14 @@
    "label": "Future Roles Opt-in",
    "default": "0",
    "read_only": 1
+  },
+  {
+   "fieldname": "fair",
+   "fieldtype": "Link",
+   "label": "Fair",
+   "options": "Fair Event",
+   "read_only": 1,
+   "in_standard_filter": 1
   },
   {
    "fieldname": "source",

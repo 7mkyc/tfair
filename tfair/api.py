@@ -55,8 +55,30 @@ def _jobs_file():
 		return json.load(f)
 
 
-def get_jobs():
-	return _jobs_file()
+def get_jobs(fair=None):
+	"""Jobs come from the Fair Job list in ERPNext. The bundled file is only a fallback until it is filled."""
+	from tfair.jobs import pool_title, portal_jobs
+
+	try:
+		jobs = portal_jobs(fair)
+	except Exception:
+		frappe.log_error(title="Tank Fair: could not read Fair Job", message=frappe.get_traceback())
+		jobs = None
+	if jobs is None:
+		src = _jobs_file()
+		jobs = dict(src, pool=[dict(j, title=pool_title(j)) for j in src["pool"]])
+	return jobs
+
+
+def resolve_fair(code=None):
+	"""The open fair with this link code, otherwise the current fair. None until a fair exists."""
+	from tfair.jobs import find_fair
+
+	try:
+		return find_fair(code)
+	except Exception:
+		frappe.log_error(title="Tank Fair: could not read Fair Event", message=frappe.get_traceback())
+		return None
 
 
 def is_hr(user=None):
@@ -91,25 +113,25 @@ def get_links():
 	}
 
 
-def get_boot():
+def get_boot(fair_code=None):
+	fair = resolve_fair(fair_code)
 	return {
 		"links": get_links(),
-		"jobs": get_jobs(),
+		"fair": fair.name if fair else "",
+		"jobs": get_jobs(fair.name if fair else None),
 		"csrf_token": frappe.sessions.get_csrf_token() if frappe.session.user != "Guest" else "",
 		"is_hr": is_hr(),
 	}
 
 
-def find_job(route, job_id):
+def find_job(route, job_id, fair=None):
 	key = {"roles": "vacancies", "pool": "pool", "intern": "internships"}.get(route)
 	if not key:
 		return None
-	return next((j for j in get_jobs()[key] if j["id"] == job_id), None)
+	return next((j for j in get_jobs(fair)[key] if j["id"] == job_id), None)
 
 
 def job_title(route, job):
-	if route == "pool":
-		return f"Future Opportunities – {job['title']}"
 	if route == "intern":
 		return f"{job['title']} Internship"
 	return job["title"]
@@ -133,9 +155,12 @@ def fail(msg):
 def submit():
 	f = frappe.form_dict
 	route, job_id = clean(f.get("route"), 10), clean(f.get("job_id"), 20)
-	job = find_job(route, job_id)
-	if not job:
+	if not job_id:
 		fail("Please choose a role.")
+	fair = resolve_fair(clean(f.get("fair"), 60))
+	job = find_job(route, job_id, fair.name if fair else None)
+	if not job:
+		fail("This role is no longer open. Please choose another one.")
 
 	track = ""
 	if route == "intern":
@@ -206,7 +231,8 @@ def submit():
 			"university_or_employer": clean(f.get("organization")),
 			"talent_pool_opt_in": 1 if str(f.get("talent_pool_opt_in")) == "1" else 0,
 			"privacy_ack": 1,
-			"source": EVENT,
+			"fair": fair.name if fair else None,
+			"source": fair.fair_name if fair else EVENT,
 			"status": "New",
 		}
 	)
@@ -264,6 +290,13 @@ def _sign(exp, password):
 def _check_token(token):
 	if is_hr():
 		return
+	if (token or "").startswith("u:"):  # a Fair User signed in at /rfare/admin
+		from tfair.admin import user_from_token
+
+		user = user_from_token(token)
+		if user and user.can_dashboard:
+			return
+		frappe.throw(_("Please sign in again."), frappe.AuthenticationError)
 	password = _dashboard_password()
 	try:
 		exp, sig = (token or "").split(".", 1)
@@ -293,7 +326,7 @@ def _top(counter, n=None):
 
 @frappe.whitelist(allow_guest=True, methods=["POST"])
 @rate_limit(limit=1200, seconds=60)
-def dashboard_stats(token=None):
+def dashboard_stats(token=None, fair=None):
 	_check_token(token)
 	from collections import Counter
 
@@ -303,11 +336,17 @@ def dashboard_stats(token=None):
 		DOCTYPE,
 		fields=[
 			"name", "creation", "applicant_name", "opportunity_type", "department", "job_title",
-			"career_level", "governorate", "talent_pool_opt_in", "possible_duplicate",
+			"career_level", "governorate", "talent_pool_opt_in", "possible_duplicate", "fair", "job_code",
 		],
 		order_by="creation desc",
 		limit_page_length=0,
 	)
+	from tfair.jobs import fair_summary, hidden_name_codes
+
+	fairs = fair_summary(Counter(r.fair for r in rows))
+	if fair:
+		rows = [r for r in rows if r.fair == fair]
+	private = hidden_name_codes()
 	now = now_datetime()
 	today = now.date()
 	hour_ago = add_to_date(now, hours=-1)
@@ -342,12 +381,13 @@ def dashboard_stats(token=None):
 		"latest": [
 			{
 				"ref": r.name,
-				"first_name": (r.applicant_name or "").split(" ")[0],
+				"first_name": "Candidate" if r.job_code in private else (r.applicant_name or "").split(" ")[0],
 				"role": r.job_title,
 				"at": str(r.creation)[11:16],
 				"date": str(r.creation)[:10],
 			}
 			for r in rows[:8]
 		],
+		"fairs": fairs,
 		"server_time": now.strftime("%H:%M:%S"),
 	}

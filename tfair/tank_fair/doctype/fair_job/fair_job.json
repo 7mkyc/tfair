@@ -1,0 +1,229 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 0,
+ "creation": "2026-12-12 16:00:00.000000",
+ "description": "A job shown on the candidate portal (/rfare). Saving here updates the portal at once.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "job_title",
+  "opportunity_type",
+  "department",
+  "column_break_a",
+  "status",
+  "location",
+  "period",
+  "section",
+  "sort_order",
+  "job_code",
+  "hide_names",
+  "changed_by",
+  "section_fairs",
+  "fairs",
+  "section_details",
+  "purpose",
+  "duties",
+  "requirements",
+  "kpis",
+  "tracks"
+ ],
+ "fields": [
+  {
+   "fieldname": "job_title",
+   "fieldtype": "Data",
+   "label": "Job Title",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "bold": 1,
+   "description": "Shown to candidates exactly as written. Internships get the word “Internship” added at the end."
+  },
+  {
+   "fieldname": "opportunity_type",
+   "fieldtype": "Select",
+   "label": "Show Under",
+   "options": "2026 Role\n2027 Talent Pool\nInternship",
+   "default": "2027 Talent Pool",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Function",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "e.g. Finance, Commercial, HR. Use the same spelling as the other jobs, because candidates filter by it."
+  },
+  {
+   "fieldname": "column_break_a",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nClosed",
+   "default": "Open",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Closed jobs are kept here but hidden from the portal."
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "label": "Location",
+   "description": "Optional, e.g. Cairo, Delta."
+  },
+  {
+   "fieldname": "period",
+   "fieldtype": "Data",
+   "label": "Hiring Period",
+   "depends_on": "eval:doc.opportunity_type=='2026 Role'",
+   "description": "Optional, e.g. Q4 2026."
+  },
+  {
+   "fieldname": "section",
+   "fieldtype": "Data",
+   "label": "Areas / Section",
+   "depends_on": "eval:doc.opportunity_type!='Internship'"
+  },
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "Order",
+   "default": "0",
+   "description": "Smaller numbers come first."
+  },
+  {
+   "fieldname": "job_code",
+   "fieldtype": "Data",
+   "label": "Job Code",
+   "unique": 1,
+   "no_copy": 1,
+   "set_only_once": 1,
+   "description": "Leave empty and the system creates one."
+  },
+  {
+   "fieldname": "hide_names",
+   "fieldtype": "Check",
+   "label": "Hide applicant names",
+   "default": "0",
+   "description": "Keeps names off the live dashboard and Telegram, for roles where applying is itself sensitive."
+  },
+  {
+   "fieldname": "changed_by",
+   "fieldtype": "Data",
+   "label": "Last Changed By",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_fairs",
+   "fieldtype": "Section Break",
+   "label": "Fairs"
+  },
+  {
+   "fieldname": "fairs",
+   "fieldtype": "Table",
+   "label": "Show at these fairs",
+   "options": "Fair Job Event",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_details",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "purpose",
+   "fieldtype": "Small Text",
+   "label": "Job Purpose",
+   "reqd": 1
+  },
+  {
+   "fieldname": "duties",
+   "fieldtype": "Text",
+   "label": "Key Accountabilities",
+   "description": "One point per line."
+  },
+  {
+   "fieldname": "requirements",
+   "fieldtype": "Text",
+   "label": "Minimum Requirements",
+   "description": "One point per line."
+  },
+  {
+   "fieldname": "kpis",
+   "fieldtype": "Text",
+   "label": "Success Measures",
+   "depends_on": "eval:doc.opportunity_type!='Internship'",
+   "description": "One point per line. Optional."
+  },
+  {
+   "fieldname": "tracks",
+   "fieldtype": "Text",
+   "label": "Internship Tracks",
+   "depends_on": "eval:doc.opportunity_type=='Internship'",
+   "mandatory_depends_on": "eval:doc.opportunity_type=='Internship'",
+   "description": "One track per line: Name | Months | Who can apply | Description. Example: Summer Internship | July–September | Year 1 to 3 students | Join the team for…"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-12 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tank Fair",
+ "name": "Fair Job",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "HR User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
+ ],
+ "search_fields": "job_title,department,opportunity_type",
+ "show_title_field_in_link": 1,
+ "title_field": "job_title",
+ "sort_field": "sort_order",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

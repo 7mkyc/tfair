@@ -5,7 +5,7 @@ const REFRESH_MS = 10000;
 const app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => Number(n || 0).toLocaleString('en-US');
-let timer = null, last = null, built = false;
+let timer = null, last = null, built = false, fair = '';
 
 async function call(method, data){
   const r = await fetch('/api/method/tfair.api.' + method, {
@@ -28,7 +28,7 @@ function login(msg){
   app.innerHTML = `<div class="login"><form id="lf">
     <div class="logo"></div>
     <h1>Live dashboard</h1>
-    <p>AmCham Career Expo 2026 · applications as they come in.</p>
+    <p>${esc(BOOT.fair_name || 'Career fair')} · applications as they come in.</p>
     <input type="password" name="pw" placeholder="Dashboard password" autocomplete="current-password" autofocus>
     <div class="err" id="er">${esc(msg || '')}</div>
     <button class="btn" id="go">Open dashboard</button>
@@ -52,7 +52,7 @@ function login(msg){
 function shell(){
   app.innerHTML = `
   <header class="top"><div class="wrap">
-    <div class="logo"></div><div class="ttl">Expo live dashboard</div><div class="sp"></div>
+    <div class="logo"></div><div class="ttl">Expo live dashboard</div><select id="fair" class="out" aria-label="Fair"><option value="">All fairs</option></select><div class="sp"></div>
     <div class="live" id="live"><i></i><span>Connecting…</span></div>
     ${BOOT.signed_in_hr ? '' : '<button class="out" id="out">Sign out</button>'}
   </div></header>
@@ -74,10 +74,12 @@ function shell(){
       <div class="panel"><h2>By function</h2><div id="func"></div></div>
       <div class="panel"><h2>Top roles</h2><div id="roles"></div></div>
       <div class="panel"><h2>Career level</h2><div id="level"></div><h2 style="margin-top:18px">Residence <span>· top 8</span></h2><div id="res"></div></div>
+      <div class="panel wide"><h2>By fair <span>· applications and open jobs</span></h2><div id="fairs"></div></div>
     </section>
   </main>`;
   const out = document.getElementById('out');
   if (out) out.onclick = () => { localStorage.removeItem(TOKEN_KEY); login(); };
+  document.getElementById('fair').onchange = e => { fair = e.target.value; last = null; refresh(); };
   built = true;
 }
 
@@ -108,9 +110,18 @@ function hoursChart(per){
     <div class="xl">${hrs.map(h => `<span>${lab(h)}</span>`).join('')}</div>`;
 }
 
+function fairList(list){
+  const sel = document.getElementById('fair');
+  const html = '<option value="">All fairs</option>' + list.map(f => `<option value="${esc(f.code)}">${esc(f.name)}</option>`).join('');
+  if (sel.dataset.h !== html) { sel.innerHTML = html; sel.dataset.h = html; sel.value = fair; }
+  bars('fairs', list.map(f => ({label: f.name, count: f.applications})));
+  document.querySelectorAll('#fairs .hb').forEach((el, i) => { el.querySelector('.l').textContent = `${list[i].name} · ${fmt(list[i].jobs)} ${list[i].jobs === 1 ? 'job' : 'jobs'}`; });
+}
+
 function render(d){
   if (!built) shell();
   const p = last || {};
+  fairList(d.fairs || []);
   const big = document.getElementById('total');
   big.textContent = fmt(d.total);
   if (last && d.total !== p.total) { const c = document.getElementById('bigc'); c.classList.remove('flash'); void c.offsetWidth; c.classList.add('flash'); }
@@ -138,8 +149,9 @@ function render(d){
 
 async function refresh(){
   try {
-    const d = await call('dashboard_stats', {token: localStorage.getItem(TOKEN_KEY) || ''});
-    render(d);
+    const asked = fair;
+    const d = await call('dashboard_stats', {token: localStorage.getItem(TOKEN_KEY) || '', fair: asked});
+    if (asked === fair) render(d);
   } catch (err) {
     if (err.status === 401 || err.status === 403) { localStorage.removeItem(TOKEN_KEY); login('Please sign in again.'); return; }
     const lv = document.getElementById('live');

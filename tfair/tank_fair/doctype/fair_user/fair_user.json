@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-12 16:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "username",
+  "full_name",
+  "enabled",
+  "column_break_a",
+  "can_add",
+  "can_delete",
+  "can_dashboard",
+  "token_key"
+ ],
+ "fields": [
+  {
+   "fieldname": "username",
+   "fieldtype": "Data",
+   "label": "Username",
+   "reqd": 1,
+   "unique": 1,
+   "set_only_once": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Can sign in",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "column_break_a",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "can_add",
+   "fieldtype": "Check",
+   "label": "Add and edit jobs",
+   "default": "0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "can_delete",
+   "fieldtype": "Check",
+   "label": "Delete jobs",
+   "default": "0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "can_dashboard",
+   "fieldtype": "Check",
+   "label": "See the dashboard",
+   "default": "0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "token_key",
+   "fieldtype": "Data",
+   "label": "Token Key",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-12 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tank Fair",
+ "name": "Fair User",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "username",
+ "in_create": 1,
+ "track_changes": 1,
+ "description": "People who manage fair jobs at /rfare/admin without an ERPNext account. Add them and set passwords from the Users tab there."
+}
